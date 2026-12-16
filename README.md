@@ -37,7 +37,7 @@ python3 -m http.server 8765
 - Google 表單要先在表單設定裡**開始接受回覆**，並關閉「需要登入」，網頁送出才會成功。no-cors 看不到回應內容，所以表單關閉回覆時，網頁仍會顯示「已送出」；上線前請手動測一次並到表單後台確認收到。
 - 表單送出是這個頁面唯一會連到外部的動作（docs.google.com），沒有分析或追蹤程式。
 
-## 之後發布到 GitHub Pages（經 Tony 同意後才做）
+## 之後發布到 GitHub Pages（確認後才做）
 
 1. 建立公開 repo（例如 `tonywang10101/giligowla`），把這個資料夾的內容放到 repo 根目錄（`_work/`、`_preview/` 已在 .gitignore）。repo 裡不要放 App 原始碼或任何測試資料。
 2. Settings → Pages → Source 選「Deploy from a branch」，branch 選 `main`、資料夾 `/ (root)`。網址會是 `https://tonywang10101.github.io/giligowla/`。
@@ -45,9 +45,9 @@ python3 -m http.server 8765
 4. `og:image` 目前是相對路徑；上線後建議改成完整網址（例如 `https://tonywang10101.github.io/giligowla/assets/img/og.png`），社群平台才抓得到。
 5. 若要開 Issues 收回饋，請加上「請勿貼任何個案資料」的提醒，或改用表單。
 
-## 配色與方案（Tony 12/16）
+## 配色與方案（12/16）
 
-- 配色參考 Tony 提供的藍綠色／桃紅色插畫配色：土耳其藍 #43B5CF、洋紅 #F24690、陽光黃 #FFD84D、腮紅粉、淺藍 #BFE7EF、近白底 #FCFEFD；文字用深青綠 #143A43。粉紅色按鈕用同色系較深的 #C72A6E 配白字，因為亮洋紅配深字或白字都不到 WCAG AA。只參考顏色，沒有使用該圖的字樣、標語或角色。
+- 配色參考 提供的藍綠色／桃紅色插畫配色：土耳其藍 #43B5CF、洋紅 #F24690、陽光黃 #FFD84D、腮紅粉、淺藍 #BFE7EF、近白底 #FCFEFD；文字用深青綠 #143A43。粉紅色按鈕用同色系較深的 #C72A6E 配白字，因為亮洋紅配深字或白字都不到 WCAG AA。只參考顏色，沒有使用該圖的字樣、標語或角色。
 - 方案：一般 NT$300／月或一年 NT$3,000；學生 NT$150／月或一年 NT$1,500。一年方案一次付清，以 10 個月計價。
 
 ## 內容原則
