@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嘰哩呱啦 GiLiGowLa｜在自己電腦上完成的諮商逐字稿與質性研究工具（Mac）</title>
+<meta name="description" content="嘰哩呱啦是給諮商所學生、諮商師與研究者用的 Mac 逐字稿工具：在你的電腦上轉逐字稿、邊聽邊校對、標記助人技巧、看分析圖表、做質性編碼。錄音與逐字稿不上傳。先免費用，只有匯出要付費。">
+<meta name="theme-color" content="#FCFEFD">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="嘰哩呱啦 GiLiGowLa｜諮商逐字稿與質性研究工具">
+<meta property="og:description" content="在自己的 Mac 上轉逐字稿、校對、標記、分析與質性編碼。錄音不上傳，先免費用，只有匯出要付費。">
+<meta property="og:image" content="assets/img/og.png">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/huninn-subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<!-- 共用的手繪抖動濾鏡 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/></filter>
+  <symbol id="plumeria" viewBox="0 0 60 60">
+    <g stroke="#143A43" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M30 30 C22 18 24 6 32 6 C40 7 38 20 30 30Z" fill="#fff"/>
+      <path d="M30 30 C42 22 54 25 53 33 C51 41 39 37 30 30Z" fill="#fff"/>
+      <path d="M30 30 C38 42 34 54 26 52 C18 49 23 38 30 30Z" fill="#fff"/>
+      <path d="M30 30 C18 38 7 34 8 26 C10 18 21 22 30 30Z" fill="#fff"/>
+      <path d="M30 30 C20 25 16 13 22 10 C28 8 31 20 30 30Z" fill="#fff" opacity=".0"/>
+    </g>
+    <circle cx="30" cy="30" r="6" fill="#FFD84D" stroke="#143A43" stroke-width="2"/>
+  </symbol>
+  <symbol id="spark" viewBox="0 0 40 40"><path d="M20 3 C21 14 26 19 37 20 C26 21 21 26 20 37 C19 26 14 21 3 20 C14 19 19 14 20 3Z" fill="#FFD84D" stroke="#143A43" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="嘰哩呱啦 回到頁首">
+      <svg class="brand-duck" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M10 30 C8 20 16 12 25 13 C33 14 37 21 35 28 C42 27 44 33 40 38 C34 44 16 44 11 38 C9 35 9 33 10 30Z" fill="#FFD84D"/><path d="M33 19 L44 21 L34 25Z" fill="#FFD84D"/><circle cx="27" cy="19" r="2" fill="#143A43"/><path d="M17 31 C21 35 27 35 30 32" fill="none"/></g></svg>
+      <span class="brand-name">嘰哩呱啦</span><span class="brand-en">GiLiGowLa</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="sr">選單</span><span aria-hidden="true">☰</span></button>
+    <nav id="nav-links" class="nav-links" aria-label="頁面導覽">
+      <a href="#demo">玩玩看</a><a href="#workflows">怎麼用</a><a href="#features">功能清單</a><a href="#privacy">隱私</a><a href="#install">安裝</a><a href="#pricing">價格</a><a href="#faq">常見問題</a>
+      <a class="btn btn-sm btn-pink" data-download href="https://github.com/tonywang10101/giligowla/releases/latest">免費下載</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="sticker sticker-mint rot-l">先免費用，只有匯出要付費</p>
+      <h1 class="hand">嘰哩呱啦<span class="h1-en">GiLiGowLa</span></h1>
+      <p class="promise">把會談錄音，在<mark class="hl">你自己的電腦上</mark>變成好讀、好改、好分析的逐字稿。</p>
+      <p class="sub">給諮商所學生、實務工作者與做質性研究的你。轉逐字稿、邊聽邊校對、標記助人技巧、看圖表、做質性編碼，都在同一個 App 裡完成，錄音和逐字稿不上傳。</p>
+      <div class="cta-row">
+        <a class="btn btn-pink btn-lg" data-download href="https://github.com/tonywang10101/giligowla/releases/latest">免費下載試用</a>
+        <a class="btn btn-ghost btn-lg" href="#workflows">看看怎麼用</a>
+      </div>
+      <ul class="hero-chips" aria-label="重點">
+        <li>Mac（M 系列晶片）</li><li>錄音不上傳</li><li>繁體中文夾英文</li><li>Windows 開發中</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 480 420" class="hero-svg">
+        <g filter="url(#wobble)">
+          <!-- 太陽 -->
+          <g class="spin-slow" style="transform-origin:400px 70px">
+            <circle cx="400" cy="70" r="34" fill="#FFD84D" stroke="#143A43" stroke-width="3"/>
+            <g stroke="#143A43" stroke-width="3" stroke-linecap="round">
+              <path d="M400 18 v-12"/><path d="M400 122 v12"/><path d="M348 70 h-12"/><path d="M452 70 h12"/>
+              <path d="M363 33 l-9 -9"/><path d="M437 107 l9 9"/><path d="M437 33 l9 -9"/><path d="M363 107 l-9 9"/>
+            </g>
+          </g>
+          <!-- 筆電 -->
+          <path d="M70 120 h270 a14 14 0 0 1 14 14 v160 h-298 v-160 a14 14 0 0 1 14 -14z" fill="#fff" stroke="#143A43" stroke-width="3.2"/>
+          <path d="M30 294 h380 l-18 30 h-344z" fill="#BFE7EF" stroke="#143A43" stroke-width="3.2" stroke-linejoin="round"/>
+          <rect x="78" y="132" width="254" height="22" rx="6" fill="#FDEAF3" stroke="#143A43" stroke-width="2"/>
+          <circle cx="92" cy="143" r="4" fill="#F24690"/><circle cx="106" cy="143" r="4" fill="#FFD84D"/><circle cx="120" cy="143" r="4" fill="#43B5CF"/>
+          <!-- 逐字稿行 -->
+          <rect x="90" y="168" width="34" height="14" rx="7" fill="#8FD3E3" stroke="#143A43" stroke-width="2"/>
+          <path d="M134 175 h120" stroke="#143A43" stroke-width="3" stroke-linecap="round"/>
+          <rect x="90" y="194" width="34" height="14" rx="7" fill="#F9C3DC" stroke="#143A43" stroke-width="2"/>
+          <path d="M134 201 h160" stroke="#143A43" stroke-width="3" stroke-linecap="round"/>
+          <path d="M134 214 h90" stroke="#143A43" stroke-width="3" stroke-linecap="round"/>
+          <rect x="90" y="230" width="34" height="14" rx="7" fill="#8FD3E3" stroke="#143A43" stroke-width="2"/>
+          <path d="M134 237 h70" stroke="#143A43" stroke-width="3" stroke-linecap="round"/>
+          <rect x="214" y="229" width="64" height="16" rx="8" fill="#FFE98A" stroke="#143A43" stroke-width="2"/>
+          <!-- 長條 -->
+          <rect x="250" y="252" width="14" height="30" fill="#F24690" stroke="#143A43" stroke-width="2"/>
+          <rect x="270" y="240" width="14" height="42" fill="#43B5CF" stroke="#143A43" stroke-width="2"/>
+          <rect x="290" y="260" width="14" height="22" fill="#FFD84D" stroke="#143A43" stroke-width="2"/>
+          <!-- 鴨子吉祥物 -->
+          <g class="bob">
+            <path d="M300 330 C292 290 320 262 356 264 C388 266 404 292 398 318 C426 314 436 340 418 360 C396 384 326 386 306 362 C298 352 298 342 300 330Z" fill="#FFD84D" stroke="#143A43" stroke-width="3.4" stroke-linejoin="round"/>
+            <path d="M392 288 L432 294 L396 308Z" fill="#FFD84D" stroke="#143A43" stroke-width="3" stroke-linejoin="round"/>
+            <circle cx="370" cy="290" r="5" fill="#143A43"/><circle cx="372" cy="288" r="1.6" fill="#fff"/>
+            <path d="M326 334 C340 350 366 350 376 336" fill="none" stroke="#143A43" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="352" cy="306" r="7" fill="#F8B7D4" opacity=".8"/>
+            <!-- 耳機 -->
+            <path d="M326 282 C330 248 386 244 398 276" fill="none" stroke="#143A43" stroke-width="4" stroke-linecap="round"/>
+            <rect x="318" y="278" width="16" height="24" rx="6" fill="#F24690" stroke="#143A43" stroke-width="2.6"/>
+          </g>
+          <!-- 對話泡泡 -->
+          <g class="bob2">
+            <path d="M330 168 h110 a16 16 0 0 1 16 16 v40 a16 16 0 0 1 -16 16 h-60 l-22 20 l4 -20 h-32 a16 16 0 0 1 -16 -16 v-40 a16 16 0 0 1 16 -16z" fill="#fff" stroke="#143A43" stroke-width="3"/>
+            <g stroke="#F24690" stroke-width="4" stroke-linecap="round"><path d="M340 204 v0"/><path d="M352 196 v16"/><path d="M364 188 v32"/><path d="M376 198 v12"/><path d="M388 190 v28"/><path d="M400 200 v8"/><path d="M412 194 v20"/><path d="M424 200 v8"/><path d="M436 204 v0"/></g>
+          </g>
+        </g>
+        <use href="#plumeria" x="20" y="40" width="64" height="64" class="spin-slow2"/>
+        <use href="#plumeria" x="430" y="300" width="44" height="44"/>
+        <use href="#spark" x="260" y="60" width="34" height="34" class="twinkle"/>
+        <use href="#spark" x="34" y="330" width="26" height="26" class="twinkle d2"/>
+        <path d="M120 70 c14 -14 28 14 42 0 s28 14 42 0" fill="none" stroke="#43B5CF" stroke-width="4" stroke-linecap="round" filter="url(#wobble)"/>
+      </svg>
+    </div>
+  </div>
+  <div class="squiggle-divider" aria-hidden="true"></div>
+</section>
+
+<!-- 2. DEMO DASHBOARD -->
+<section id="demo" class="sec sec-demo">
+  <div class="wrap">
+    <p class="kicker">互動示範</p>
+    <h2 class="hand">來玩玩看分析圖表</h2>
+    <p class="lead">下面是一段<strong>虛構的演練會談</strong>做成的示範畫面（人物、內容都是編的）。點點看逐字稿、技巧小標籤，圖表會跟著變。真正的 App 還有更多圖表，這裡只放幾個讓你先感受一下。</p>
+
+    <div class="dash" id="dash">
+      <div class="dash-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="dash-title">虛構演練・第 3 次會談・小安（示範資料）</span>
+        <span class="dash-pill">片段 00:00–08:00</span>
+      </div>
+      <div class="dash-grid">
+        <div class="card c-ratio">
+          <h3 class="card-h">誰說比較多？</h3>
+          <div class="ratio-wrap">
+            <svg id="ratioChart" viewBox="0 0 200 200" role="img" aria-labelledby="ratioDesc"><title id="ratioDesc">說話比例圖</title></svg>
+            <ul class="legend" id="ratioLegend"></ul>
+          </div>
+          <p class="tiny">依每句的說話時間估算（示範用）。</p>
+        </div>
+
+        <div class="card c-skills">
+          <h3 class="card-h">助人技巧時間軸</h3>
+          <div class="chips" id="skillChips" role="group" aria-label="篩選技巧"></div>
+          <div class="tl-scroll"><svg id="timeline" viewBox="0 0 520 110" role="img" aria-label="技巧出現的時間點"></svg></div>
+          <p class="tiny">點小標籤可以只看某一種技巧；技巧清單在 App 裡可以自己調整。</p>
+        </div>
+
+        <div class="card c-transcript">
+          <h3 class="card-h">逐字稿（點一句看看）</h3>
+          <ol class="tx" id="transcript"></ol>
+        </div>
+
+        <div class="card c-emotion">
+          <h3 class="card-h">情緒詞彙・出現次數</h3>
+          <div class="seg" role="group" aria-label="切換說話者">
+            <button type="button" class="seg-b is-on" data-who="all" aria-pressed="true">全部</button>
+            <button type="button" class="seg-b" data-who="個案" aria-pressed="false">個案</button>
+            <button type="button" class="seg-b" data-who="諮商師" aria-pressed="false">諮商師</button>
+          </div>
+          <svg id="emotionChart" viewBox="0 0 320 170" role="img" aria-label="情緒詞彙出現次數長條圖"></svg>
+          <p class="note-box"><strong>只數詞，不判斷情緒。</strong>這張圖只計算逐字稿裡出現了哪些情緒相關的詞、各幾次，不推論當事人的感受，也不是任何診斷。</p>
+          <p class="tiny" id="emotionWords"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. WORKFLOWS -->
+<section id="workflows" class="sec sec-flow">
+  <div class="wrap">
+    <p class="kicker">三種常見用法</p>
+    <h2 class="hand">你想拿它來做什麼？</h2>
+    <div class="tabs" role="tablist" aria-label="三種工作流程">
+      <button role="tab" id="tab-a" aria-controls="panel-flow" aria-selected="true" class="tab t-pink" data-flow="transcript">📝 逐字稿</button>
+      <button role="tab" id="tab-b" aria-controls="panel-flow" aria-selected="false" class="tab t-mint" data-flow="practice" tabindex="-1">🎧 演練學習</button>
+      <button role="tab" id="tab-c" aria-controls="panel-flow" aria-selected="false" class="tab t-violet" data-flow="research" tabindex="-1">🔍 質性研究</button>
+    </div>
+    <div class="flow" id="panel-flow" role="tabpanel" aria-labelledby="tab-a">
+      <p class="flow-intro" id="flowIntro"></p>
+      <ol class="steps" id="flowSteps"></ol>
+      <div class="flow-stage">
+        <div class="flow-art"><svg id="flowArt" viewBox="0 0 360 230" aria-hidden="true"></svg></div>
+        <div class="flow-text">
+          <p class="flow-num" id="flowNum"></p>
+          <h3 class="hand flow-h" id="flowTitle"></h3>
+          <p id="flowBody"></p>
+          <div class="flow-nav">
+            <button type="button" class="btn btn-ghost btn-sm" id="flowPrev">← 上一步</button>
+            <button type="button" class="btn btn-sun btn-sm" id="flowNext">下一步 →</button>
+          </div>
+        </div>
+      </div>
+      <p class="flow-extra" id="flowExtra"></p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. FEATURES -->
+<section id="features" class="sec sec-feat">
+  <div class="wrap">
+    <p class="kicker">完整功能清單</p>
+    <h2 class="hand">裡面還有這些</h2>
+    <p class="lead">依用途分成幾類，點開每一項看看細節。<button type="button" class="linkish" id="expandAll">全部展開</button></p>
+    <div class="feat-grid" id="featGrid"></div>
+    <p class="tiny center">清單依目前的 Mac 版整理，之後會隨更新調整。</p>
+  </div>
+</section>
+
+<!-- 5. PRIVACY -->
+<section id="privacy" class="sec sec-privacy">
+  <div class="wrap">
+    <p class="kicker">隱私與倫理</p>
+    <h2 class="hand">以諮商倫理為出發點的資料保護設計</h2>
+    <p class="lead">個案的聲音和故事很珍貴。嘰哩呱啦從一開始就照「資料留在你手上」來設計：</p>
+    <div class="priv-grid">
+      <article class="priv p1">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="12" y="16" width="56" height="38" rx="6" fill="#fff"/><path d="M6 60 h68 l-6 8 h-56z" fill="#BFE7EF"/><path d="M30 34 l8 8 l14 -14" fill="none" stroke="#1F8FA6" stroke-width="4"/></g></svg>
+        <h3>在你的電腦上完成</h3>
+        <p>轉逐字稿、分辨說話者、分析圖表，全程在你的電腦上完成，錄音和逐字稿不會上傳。<sup><a href="#fn1" id="fnref1">1</a></sup>也沒有放任何使用行為追蹤。</p>
+      </article>
+      <article class="priv p2">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="16" y="10" width="48" height="60" rx="6" fill="#fff"/><path d="M26 26 h28 M26 38 h28 M26 50 h16" /><rect x="40" y="44" width="18" height="12" fill="#143A43"/></g></svg>
+        <h3>匯出前先做去識別檢查</h3>
+        <p>每次匯出前，會有一份 8 項的確認清單提醒你檢查姓名、檔名等可辨識資訊；也可以設定替換規則（例如把真名換成代號），套用到文字、筆記和標籤上。</p>
+      </article>
+      <article class="priv p3">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="18" y="36" width="44" height="34" rx="6" fill="#FFD84D"/><path d="M28 36 v-8 a12 12 0 0 1 24 0 v8" fill="none"/><circle cx="40" cy="52" r="4" fill="#143A43"/></g></svg>
+        <h3>分享檔用密碼加密</h3>
+        <p>要把逐字稿專案或研究專案交給督導、共同研究者時，可以存成用密碼加密的 .gig／.gigp 檔，對方也用嘰哩呱啦開啟。</p>
+      </article>
+      <article class="priv p4">
+        <svg viewBox="0 0 80 80" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="14" y="16" width="52" height="50" rx="6" fill="#fff"/><path d="M14 30 h52" /><path d="M28 10 v12 M52 10 v12"/><path d="M30 46 l8 8 l14 -14" fill="none" stroke="#F24690" stroke-width="4"/></g></svg>
+        <h3>保存期限與刪除</h3>
+        <p>可以替每個專案設定保留期限，到期會提醒你；刪除時會一併清掉相關紀錄，並盡量覆寫錄音檔。</p>
+      </article>
+    </div>
+    <div class="ethics">
+      <p class="sticker sticker-sun rot-r">小提醒</p>
+      <ul>
+        <li><strong>錄音前，先取得當事人的同意</strong>，並說明錄音的用途與保存方式。</li>
+        <li><strong>交出去之前，記得去識別</strong>：姓名、學校、工作單位、特殊經歷都要處理。</li>
+        <li>保存和刪除請依你的學校、實習或服務機構的規定。工具能幫忙，倫理判斷還是在你手上。</li>
+      </ul>
+    </div>
+    <ol class="footnotes">
+      <li id="fn1">下載 App 需要網路。語音辨識等模型已經放在安裝檔裡，不用另外下載；裝好之後，轉逐字稿、分析和序號驗證都不需要連網。設定裡保留了一個可以自己填網址的「檢查更新」選項，目前沒有預設網址，不會自動連線。 <a href="#fnref1" aria-label="回到內文">↩</a></li>
+      <li>App 目前不另外替電腦裡的資料加密，建議開啟 macOS 的 FileVault（系統設定 → 隱私權與安全性 → FileVault），App 也會在沒開時提醒你。</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6. INSTALL -->
+<section id="install" class="sec sec-install">
+  <div class="wrap">
+    <p class="kicker">安裝</p>
+    <h2 class="hand">三步驟裝好，只要做一次</h2>
+    <p class="lead">目前的安裝檔還沒有經過 Apple 簽章，所以第一次打開時 Mac 會跳出警告，照下面做就好。</p>
+    <div class="install-row">
+      <article class="icard">
+        <span class="inum">01</span>
+        <svg viewBox="0 0 240 150" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="8" y="8" width="224" height="134" rx="12" fill="#fff"/><path d="M8 30 h224"/><circle cx="22" cy="19" r="3.5" fill="#F24690"/><circle cx="34" cy="19" r="3.5" fill="#FFD84D"/><circle cx="46" cy="19" r="3.5" fill="#43B5CF"/>
+          <rect x="34" y="56" width="50" height="50" rx="12" fill="#FFD84D"/><path d="M48 86 C46 74 54 68 62 70 C70 72 72 80 68 86 Z" fill="#fff"/>
+          <path d="M100 80 C120 66 140 66 156 78" fill="none" stroke="#F24690" stroke-width="4"/><path d="M148 70 l10 9 l-12 4" fill="none" stroke="#F24690" stroke-width="4"/>
+          <path d="M168 62 h22 l6 6 h22 v38 h-50z" fill="#8FD3E3"/><text x="193" y="124" font-size="11" text-anchor="middle" stroke="none" fill="#143A43">應用程式</text>
+          <text x="59" y="124" font-size="11" text-anchor="middle" stroke="none" fill="#143A43">嘰哩呱啦</text>
+        </g></svg>
+        <h3>拖進「應用程式」</h3>
+        <p>打開下載的 .dmg，把嘰哩呱啦拖進「應用程式」資料夾，再點兩下打開。看到「無法打開」的警告時，先按「完成」。</p>
+      </article>
+      <article class="icard">
+        <span class="inum">02</span>
+        <svg viewBox="0 0 240 150" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="8" y="8" width="224" height="134" rx="12" fill="#fff"/><path d="M8 30 h224"/><circle cx="22" cy="19" r="3.5" fill="#F24690"/><circle cx="34" cy="19" r="3.5" fill="#FFD84D"/><circle cx="46" cy="19" r="3.5" fill="#43B5CF"/>
+          <path d="M80 30 v112"/>
+          <path d="M18 46 h50 M18 62 h44 M18 94 h48 M18 110 h40" stroke-width="5" stroke="#D5EEF2"/>
+          <rect x="12" y="70" width="66" height="16" rx="6" fill="#BFE7EF"/>
+          <text x="45" y="81.5" font-size="8" text-anchor="middle" stroke="none" fill="#143A43">隱私權與安全性</text>
+          <path d="M94 50 h90 M94 66 h120 M94 82 h70" stroke-width="5" stroke="#D5EEF2"/>
+          <rect x="94" y="96" width="126" height="34" rx="8" fill="#FFF3B8"/>
+          <text x="104" y="117" font-size="9" stroke="none" fill="#143A43">已阻擋「嘰哩呱啦」…</text>
+        </g></svg>
+        <h3>前往「隱私權與安全性」</h3>
+        <p>打開「系統設定 → 隱私權與安全性」，往下捲到「安全性」，會看到剛剛被擋下的嘰哩呱啦。</p>
+      </article>
+      <article class="icard">
+        <span class="inum">03</span>
+        <svg viewBox="0 0 240 150" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="30" y="14" width="180" height="122" rx="14" fill="#fff"/>
+          <rect x="102" y="26" width="36" height="36" rx="9" fill="#FFD84D"/>
+          <path d="M64 76 h112" stroke-width="5" stroke="#D5EEF2"/>
+          <rect x="70" y="86" width="100" height="14" rx="5" fill="#EEF8FA"/><text x="80" y="97" font-size="9" stroke="none" fill="#143A43">● ● ● ● ● ●</text>
+          <rect x="52" y="108" width="62" height="20" rx="8" fill="#fff"/><text x="83" y="122" font-size="9" text-anchor="middle" stroke="none" fill="#143A43">取消</text>
+          <rect x="124" y="108" width="66" height="20" rx="8" fill="#F24690"/><text x="157" y="122" font-size="9" text-anchor="middle" stroke="none" fill="#143A43">強制打開</text>
+        </g></svg>
+        <h3>確認來源後按「強制打開」</h3>
+        <p>確認是嘰哩呱啦後，按「強制打開」（有些 macOS 版本寫「仍要打開」），再輸入這台電腦的登入密碼。之後就能正常點開了。</p>
+      </article>
+    </div>
+    <div class="mic-note">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="8" width="16" height="28" rx="8" fill="#F24690"/><path d="M14 30 a16 16 0 0 0 32 0" fill="none"/><path d="M30 46 v8 M22 54 h16"/></g></svg>
+      <p><strong>最後一步：允許使用麥克風。</strong>第一次在 App 裡錄音時，Mac 會問能不能使用麥克風，按「允許」就好。錄音一樣只存在你的電腦裡。（如果不小心按了不允許，可以到「系統設定 → 隱私權與安全性 → 麥克風」打開。）</p>
+    </div>
+    <div class="dl-box">
+      <div>
+        <h3 class="hand">下載嘰哩呱啦（Mac）</h3>
+        <ul class="req">
+          <li>需要：<strong>M 系列晶片的 Mac</strong>、<strong>macOS 14 以上</strong></li>
+          <li>建議 16 GB 以上記憶體（較少也能用，App 會提醒速度可能較慢）</li>
+          <li>Windows 版開發中</li>
+        </ul>
+        <p class="tiny">下載頁會附上每個版本的 SHA-256 檢查碼，可以用來確認檔案是完整的原版、沒有被改過。</p>
+      </div>
+      <a class="btn btn-pink btn-lg" data-download href="https://github.com/tonywang10101/giligowla/releases/latest">前往下載頁</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. PRICING -->
+<section id="pricing" class="sec sec-price">
+  <div class="wrap">
+    <p class="kicker">價格</p>
+    <h2 class="hand">先用用看，喜歡再付費</h2>
+    <p class="lead">下載、轉逐字稿、校對、標記、看圖表、質性編碼<strong>全部免費</strong>。只有把成果<strong>存成檔案匯出</strong>時，才需要序號。</p>
+    <div class="price-grid">
+      <article class="plan plan-free">
+        <h3>免費使用</h3>
+        <p class="price">NT$0</p>
+        <ul>
+          <li>所有編輯、標記、分析與質性編碼功能</li>
+          <li>匯出預覽、複製到剪貼簿</li>
+          <li>開啟別人給你的 .gig／.gigp 檔</li>
+          <li>完整備份（保護個案資料，永遠免費）</li>
+        </ul>
+      </article>
+      <article class="plan plan-month">
+        <p class="sticker sticker-pink rot-r tag-pop">匯出用</p>
+        <h3>一般方案</h3>
+        <div class="prices">
+          <p class="price">NT$300<span>／月</span></p>
+          <p class="price price-year">一年 NT$3,000</p>
+        </div>
+        <p class="year-note">一年方案：一次付清一年，以 10 個月計價（等於送 2 個月）</p>
+        <ul>
+          <li>解鎖所有匯出：Word、文字檔、研究成果、圖表檔、.gig／.gigp</li>
+          <li>一組序號最多可用在 2 台 Mac</li>
+          <li>序號在電腦上離線驗證，不用連網</li>
+        </ul>
+        <a class="btn btn-pink" href="#license">申請序號</a>
+      </article>
+      <article class="plan plan-student">
+        <p class="sticker sticker-mint rot-l tag-pop">學生</p>
+        <h3>學生方案</h3>
+        <div class="prices">
+          <p class="price">NT$150<span>／月</span></p>
+          <p class="price price-year">一年 NT$1,500</p>
+        </div>
+        <p class="year-note">一年方案：一次付清一年，以 10 個月計價（等於送 2 個月）</p>
+        <ul>
+          <li>內容和一般方案一樣</li>
+          <li>學生方案請另外把學生證（照片即可）寄到 <a href="mailto:giligowla.tool@gmail.com">giligowla.tool@gmail.com</a>，信裡附上你填表用的 Email。</li>
+        </ul>
+        <a class="btn btn-sun" href="#license">申請學生方案</a>
+      </article>
+    </div>
+    <div class="soon">
+      <span class="soon-i">🛒 <strong>買斷方案</strong>：之後規劃在 App Store 推出</span>
+      <span class="soon-i">🪟 <strong>Windows 版</strong>：開發中</span>
+    </div>
+  </div>
+</section>
+
+<!-- 8. LICENSE FORM -->
+<section id="license" class="sec sec-form">
+  <div class="wrap form-wrap">
+    <div class="form-side">
+      <p class="kicker">申請序號</p>
+      <h2 class="hand">填好資料，我們寄序號給你</h2>
+      <p>目前由人工處理：填好右邊的資料按「送出申請」就完成了。我們確認後會用 Email 回覆你序號與付款方式。</p>
+      <div class="where">
+        <h3>在哪裡找裝置碼？</h3>
+        <p id="deviceHint">打開嘰哩呱啦，到「設定 → 序號」（主畫面的「⚙ 設定」，或按 ⌘,），就會看到「這台 Mac 的裝置碼」，按「複製裝置碼」再貼過來。裝置碼長得像 GLG-XXXX-XXXX-XXXX-XXXX，不是 Mac 的序號。第一次匯出時跳出的序號視窗裡也看得到。</p>
+      </div>
+      <p class="tiny">表單打不開或送不出去？也可以<a data-form-link href="https://docs.google.com/forms/d/e/1FAIpQLSeTY-1nwsTYj3MMoowkXz7g70kDBO1at9QMIlnKYI_K0zD7OA/viewform" target="_blank" rel="noopener">直接開啟申請表單</a>，或寫信到 <a href="mailto:giligowla.tool@gmail.com" data-contact>giligowla.tool@gmail.com</a>。</p>
+    </div>
+    <form class="lform" id="licenseForm" novalidate>
+      <label for="f-name">姓名</label>
+      <input id="f-name" name="name" type="text" autocomplete="name" required>
+      <label for="f-email">Email</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required>
+      <label for="f-device">裝置碼</label>
+      <input id="f-device" name="device" type="text" placeholder="GLG-XXXX-XXXX-XXXX-XXXX" spellcheck="false" autocapitalize="characters" required>
+      <fieldset class="plans">
+        <legend>方案</legend>
+        <p class="plan-group">一般方案</p>
+        <label class="check"><input type="radio" name="plan" value="一般方案・月繳（NT$300／月）" checked> 一般方案・月繳（NT$300／月）</label>
+        <label class="check"><input type="radio" name="plan" value="一般方案・年繳（NT$3,000／年）"> 一般方案・年繳（NT$3,000／年）</label>
+        <p class="plan-group">學生方案</p>
+        <label class="check"><input type="radio" name="plan" value="學生方案・月繳（NT$150／月）" data-student> 學生方案・月繳（NT$150／月）</label>
+        <label class="check"><input type="radio" name="plan" value="學生方案・年繳（NT$1,500／年）" data-student> 學生方案・年繳（NT$1,500／年）</label>
+      </fieldset>
+      <label for="f-note">備註（選填）</label>
+      <textarea id="f-note" name="note" rows="3" placeholder="付款資訊（例如：付款方式、轉帳帳號後五碼、付款日期），或其他想告訴我們的事"></textarea>
+      <p class="tiny student-note" id="studentNote" hidden>學生方案請另外把學生證（照片即可）寄到 <a href="mailto:giligowla.tool@gmail.com">giligowla.tool@gmail.com</a>，信裡附上你填表用的 Email。</p>
+      <p class="form-err" id="formErr" role="alert"></p>
+      <button class="btn btn-pink btn-lg" type="submit">送出申請</button>
+      <p class="tiny">🔒 資料由 Google 表單代收，只會用來寄送你的序號。</p>
+      <p class="tiny form-ok" id="formOk" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section id="faq" class="sec sec-faq">
+  <div class="wrap narrow">
+    <p class="kicker">常見問題</p>
+    <h2 class="hand">大家常問</h2>
+    <details class="qa"><summary>真的不用連網嗎？</summary><p>對。裝好之後，轉逐字稿、分析和序號驗證都在你的電腦上完成，錄音和逐字稿不會上傳；語音辨識模型已經包在安裝檔裡。只有下載 App 的時候需要網路。</p></details>
+    <details class="qa"><summary>我的 Mac 可以用嗎？</summary><p>需要 M 系列晶片的 Mac、macOS 14 以上。建議 16 GB 以上記憶體，較少也能用，只是轉逐字稿可能比較慢。目前不支援 Intel 晶片的 Mac。</p></details>
+    <details class="qa"><summary>有 Windows 版嗎？</summary><p>Windows 版正在開發中，完成後會在這裡公告。</p></details>
+    <details class="qa"><summary>辨識得準嗎？要等多久？</summary><p>主要針對繁體中文夾雜英文的對話。約 92 分鐘的錄音，約 23 分鐘轉完，約九成段落不用改字。實際結果會因錄音品質、口音和電腦規格而不同，App 會把比較沒把握的字標成「請檢查」，方便你優先校對。</p></details>
+    <details class="qa"><summary>序號到期了怎麼辦？想退費呢？</summary><p>序號到期後只是不能匯出，已經存在 App 裡的資料、編輯和標記都還在，續約後就能繼續匯出。退費或其他問題，請來信 <a href="mailto:giligowla.tool@gmail.com">giligowla.tool@gmail.com</a>。</p></details>
+    <details class="qa"><summary>電腦壞了或換電腦，資料會不見嗎？</summary><p>資料都存在你自己的電腦裡，所以建議定期用 App 的「完整備份」（免費）存到外接硬碟，並避免把備份放在會同步到雲端的資料夾。換電腦時，序號可以來信換發到新電腦。</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="hand foot-brand">嘰哩呱啦 GiLiGowLa</p>
+      <p class="tiny">給諮商與質性研究的本機逐字稿工具・Mac 版</p>
+    </div>
+    <div>
+      <p>聯絡我們：<a href="mailto:giligowla.tool@gmail.com" data-contact>giligowla.tool@gmail.com</a></p>
+      <p class="tiny">本頁示範畫面的人物與對話皆為虛構。</p>
+    </div>
+  </div>
+  <svg class="foot-flowers" viewBox="0 0 300 60" aria-hidden="true"><use href="#plumeria" x="10" y="6" width="44" height="44"/><use href="#spark" x="70" y="20" width="22" height="22"/><use href="#plumeria" x="110" y="10" width="36" height="36"/><use href="#spark" x="170" y="14" width="18" height="18"/><use href="#plumeria" x="210" y="4" width="50" height="50"/></svg>
+</footer>
+
+<script src="assets/vendor/rough.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
