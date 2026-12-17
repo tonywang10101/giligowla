@@ -525,7 +525,6 @@
   });
   function isStudent(plan) { return /^學生方案/.test(plan || ""); }
   var PLANS = CFG.PLAN_VALUES || ["一般方案（每月 NT$300）", "學生方案（每月 NT$150）"];
-  var DEV_RE = /^GLG(-[A-Z0-9]{4}){4}$/;
   function mailtoUrl(f) {
     var body = ["你好，我想申請嘰哩呱啦的序號。", "", "姓名：" + f.name, "Email：" + f.email, "裝置碼：" + f.device, "方案：" + f.plan];
     if (f.note) body.push("備註：" + f.note);
@@ -538,12 +537,12 @@
     var btn = form.querySelector('button[type="submit"]');
     err.textContent = ""; ok.textContent = ""; ok.classList.remove("big");
     var planEl = form.querySelector('input[name="plan"]:checked');
-    var f = { name: form.name.value.trim(), email: form.email.value.trim(), device: form.device.value.trim().toUpperCase(),
+    var f = { name: form.name.value.trim(), email: form.email.value.trim(), device: form.device.value.trim(),
       plan: planEl ? planEl.value : PLANS[0], note: form.note.value.trim() };
     if (PLANS.indexOf(f.plan) < 0) f.plan = PLANS[0];
     var problems = [];
     [["name", !f.name, "請填姓名"], ["email", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email), "請填正確的 Email"],
-     ["device", !DEV_RE.test(f.device), "裝置碼格式像 GLG-XXXX-XXXX-XXXX-XXXX，請從 App 的「設定 → 序號」複製貼上"]].forEach(function (c) {
+     ["device", !f.device, "請填裝置碼"]].forEach(function (c) {
       form[c[0]].setAttribute("aria-invalid", c[1] ? "true" : "false");
       if (c[1]) problems.push(c[2]);
     });
