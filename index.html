@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="zh-Hant-TW">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TL4HF5SJ');</script>
+<script>function gtag(){dataLayer.push(arguments);}gtag('js', new Date());</script>
+<!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>嘰哩呱啦 GiLiGowLa｜在自己電腦上完成的諮商逐字稿與質性研究工具（Mac）</title>
@@ -17,6 +25,10 @@
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TL4HF5SJ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">跳到主要內容</a>
 
 <!-- 共用的手繪抖動濾鏡 -->
@@ -308,6 +320,10 @@
       </article>
     </div>
     <div class="mic-note">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="44" height="36" rx="8" fill="#FFD84D"/><path d="M18 26 l7 6 l-7 6" fill="none"/><path d="M30 38 h12" fill="none"/></g></svg>
+      <p><strong>如果看到「已損毀，無法打開，你應該將其丟到垃圾桶」：</strong>檔案沒有壞，是因為目前還沒向 Apple 付費公證。把嘰哩呱啦拖進「應用程式」資料夾後，打開 Mac 的「終端機（Terminal）」（按 ⌘＋空白鍵搜尋 Terminal），貼上這行指令並按 Enter：<br><code>xattr -cr /Applications/GiLiGowLa.app</code><br>做一次就好，之後就能正常點兩下打開。</p>
+    </div>
+    <div class="mic-note">
       <svg viewBox="0 0 60 60" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="8" width="16" height="28" rx="8" fill="#F24690"/><path d="M14 30 a16 16 0 0 0 32 0" fill="none"/><path d="M30 46 v8 M22 54 h16"/></g></svg>
       <p><strong>最後一步：允許使用麥克風。</strong>第一次在 App 裡錄音時，Mac 會問能不能使用麥克風，按「允許」就好。錄音一樣只存在你的電腦裡。（如果不小心按了不允許，可以到「系統設定 → 隱私權與安全性 → 麥克風」打開。）</p>
     </div>
@@ -410,7 +426,7 @@
         <label class="check"><input type="radio" name="plan" value="學生方案・年繳（NT$1,500／年）" data-student> 學生方案・年繳（NT$1,500／年）</label>
       </fieldset>
       <label for="f-note">備註（選填）</label>
-      <textarea id="f-note" name="note" rows="3" placeholder="付款資訊（例如：付款方式、轉帳帳號後五碼、付款日期），或其他想告訴我們的事"></textarea>
+      <textarea id="f-note" name="note" rows="3" placeholder="國北學生名稱、親友團署名、推薦人、付款資訊（例如：付款方式、轉帳帳號後五碼、付款日期），或其他想告訴我們的事"></textarea>
       <p class="tiny student-note" id="studentNote" hidden>學生方案請另外把學生證（照片即可）寄到 <a href="mailto:giligowla.tool@gmail.com">giligowla.tool@gmail.com</a>，信裡附上你填表用的 Email。</p>
       <p class="form-err" id="formErr" role="alert"></p>
       <button class="btn btn-pink btn-lg" type="submit">送出申請</button>
