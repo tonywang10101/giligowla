@@ -76,19 +76,19 @@
     { id: "summary", name: "摘要", color: "#BFE7EF" },
     { id: "here", name: "立即性", color: "#FFD84D" }
   ];
-  var SPK = { "諮商師": "#8FD3E3", "個案": "#F9C3DC" };
+  var SPK = { "心理師": "#8FD3E3", "個案": "#F9C3DC" };
   var LINES = [
-    { t: 8, who: "諮商師", text: "今天想從哪裡開始聊呢？", tag: "open" },
+    { t: 8, who: "心理師", text: "今天想從哪裡開始聊呢？", tag: "open" },
     { t: 20, who: "個案", text: "最近報告一直趕不完，晚上都睡不好，很擔心會被當掉。" },
-    { t: 78, who: "諮商師", text: "聽起來你很焦慮，也真的有點累了。", tag: "feel" },
+    { t: 78, who: "心理師", text: "聽起來你很焦慮，也真的有點累了。", tag: "feel" },
     { t: 104, who: "個案", text: "對，而且我覺得很孤單，室友都不太講話。" },
-    { t: 150, who: "諮商師", text: "你說室友都不太講話，讓你覺得好像只剩自己一個人。", tag: "restate" },
+    { t: 150, who: "心理師", text: "你說室友都不太講話，讓你覺得好像只剩自己一個人。", tag: "restate" },
     { t: 178, who: "個案", text: "嗯⋯⋯不過上週跟學姊吃飯，那天其實滿開心的。" },
-    { t: 236, who: "諮商師", text: "那頓飯和平常有什麼不一樣？", tag: "open" },
+    { t: 236, who: "心理師", text: "那頓飯和平常有什麼不一樣？", tag: "open" },
     { t: 252, who: "個案", text: "她會聽我說完，不會急著給建議，我覺得很安心。" },
-    { t: 318, who: "諮商師", text: "所以，被好好聽完，對你來說很重要；可是一回到報告，擔心又回來了。", tag: "summary" },
+    { t: 318, who: "心理師", text: "所以，被好好聽完，對你來說很重要；可是一回到報告，擔心又回來了。", tag: "summary" },
     { t: 352, who: "個案", text: "對，想到下週要上台還是好煩，也有點生氣自己一直拖。" },
-    { t: 418, who: "諮商師", text: "我注意到你說到上台時，聲音變小了，現在感覺怎麼樣？", tag: "here" },
+    { t: 418, who: "心理師", text: "我注意到你說到上台時，聲音變小了，現在感覺怎麼樣？", tag: "here" },
     { t: 446, who: "個案", text: "⋯⋯有點緊張吧，但說出來好像好一點。" }
   ];
   var END = 480;
@@ -111,20 +111,20 @@
   function drawRatio() {
     var svg = document.getElementById("ratioChart"); if (!svg) return;
     var title = svg.querySelector("title"); clear(svg); if (title) svg.appendChild(title);
-    var tot = { "諮商師": 0, "個案": 0 };
+    var tot = { "心理師": 0, "個案": 0 };
     LINES.forEach(function (l) { tot[l.who] += l.end - l.t; });
-    var sum = tot["諮商師"] + tot["個案"];
-    var pc = Math.round(tot["諮商師"] / sum * 100), pk = 100 - pc;
-    var r = R(svg), a0 = -Math.PI / 2, a1 = a0 + 2 * Math.PI * tot["諮商師"] / sum;
-    r.arc(100, 100, 168, 168, a0, a1, { fill: SPK["諮商師"], fillStyle: "hachure", hachureAngle: 60 });
+    var sum = tot["心理師"] + tot["個案"];
+    var pc = Math.round(tot["心理師"] / sum * 100), pk = 100 - pc;
+    var r = R(svg), a0 = -Math.PI / 2, a1 = a0 + 2 * Math.PI * tot["心理師"] / sum;
+    r.arc(100, 100, 168, 168, a0, a1, { fill: SPK["心理師"], fillStyle: "hachure", hachureAngle: 60 });
     r.arc(100, 100, 168, 168, a1, a0 + 2 * Math.PI, { fill: SPK["個案"], fillStyle: "zigzag", hachureGap: 6 });
     r.circle(100, 100, 82, { fill: "#FFFFFF", fillStyle: "solid" });
     txt(svg, 100, 98, "8 分鐘", { size: 16, anchor: "middle", hand: true });
     txt(svg, 100, 118, "示範片段", { size: 11, anchor: "middle", fill: "#4A6A72" });
     var lg = document.getElementById("ratioLegend");
-    lg.innerHTML = '<li><span class="sw" style="background:' + SPK["諮商師"] + '"></span>諮商師 <b>' + pc + '%</b></li>' +
+    lg.innerHTML = '<li><span class="sw" style="background:' + SPK["心理師"] + '"></span>心理師 <b>' + pc + '%</b></li>' +
       '<li><span class="sw" style="background:' + SPK["個案"] + '"></span>個案 <b>' + pk + '%</b></li>';
-    svg.setAttribute("aria-label", "說話比例：諮商師 " + pc + "%，個案 " + pk + "%");
+    svg.setAttribute("aria-label", "說話比例：心理師 " + pc + "%，個案 " + pk + "%");
   }
 
   /* chips */
@@ -158,9 +158,9 @@
     clear(svg);
     var x0 = 64, x1 = 508, sx = function (s) { return x0 + (x1 - x0) * s / END; };
     var r = R(svg);
-    txt(svg, 4, 26, "諮商師", { size: 11 }); txt(svg, 4, 50, "個案", { size: 11 }); txt(svg, 4, 79, "技巧", { size: 11 });
+    txt(svg, 4, 26, "心理師", { size: 11 }); txt(svg, 4, 50, "個案", { size: 11 }); txt(svg, 4, 79, "技巧", { size: 11 });
     LINES.forEach(function (l, i) {
-      var y = l.who === "諮商師" ? 16 : 40;
+      var y = l.who === "心理師" ? 16 : 40;
       var dim = state.filter && l.tag !== state.filter;
       var g = r.rect(sx(l.t) + 1, y, Math.max(4, sx(l.end) - sx(l.t) - 2), 14, { fill: SPK[l.who], fillStyle: "solid", roughness: 0.8, strokeWidth: 1.4, seed: 3 + i });
       g.style.opacity = dim ? 0.3 : 1; g.style.cursor = "pointer";
@@ -259,7 +259,7 @@
       extra: "",
       steps: [
         { s: "匯入或錄音", h: "匯入錄音，或直接在 App 裡錄", b: "支援 MP3、M4A、WAV、FLAC、AAC 和含聲音的 MP4。檔案多的話，可以一次排好，讓電腦依序轉換。", art: "import" },
-        { s: "在你的電腦上轉逐字稿", h: "在你的電腦上轉成逐字稿", b: "辨識、標點和分辨說話者都在你的電腦上完成，錄音不會上傳。兩人會談、三人演練都能自動分出說話者。", art: "asr" },
+        { s: "在你的電腦上轉逐字稿", h: "在你的電腦上轉成逐字稿", b: "辨識、標點和分辨說話者都在你的電腦上完成，錄音不會上傳。兩人會談、三人演練都能自動分出說話者，聽一句就能確認誰是誰。", art: "asr" },
         { s: "邊聽邊校對", h: "邊聽邊校對，改起來很順", b: "點一個字就從那裡播放，可以 0.5–2 倍速聽；比較沒把握的字會標「請檢查」。說錯人可以改說話者，常見專有名詞可以加進自己的字庫。", art: "proof" },
         { s: "筆記、匯出 Word", h: "加上筆記，匯出 Word", b: "可以替段落或整場寫筆記。匯出對話式 Word 逐字稿或三欄諮商分析表，每位說話者各自編號；匯出前會先做去識別檢查。", art: "export" }
       ]
@@ -353,36 +353,36 @@
         win(r, svg, "在這台電腦上處理");
         for (var i = 0; i < 18; i++) { var h = 10 + Math.abs(Math.sin(i * 1.7)) * 40; r.line(40 + i * 8, 110 - h / 2, 40 + i * 8, 110 + h / 2, { stroke: "#F24690", strokeWidth: 3, seed: 50 + i }); }
         r.path("M190 110 h30", { strokeWidth: 3, seed: 70 }); r.path("M212 102 l9 8 l-9 8", { strokeWidth: 3, seed: 71 });
-        pill(r, svg, 232, 60, 40, "#8FD3E3", "諮商師", 72); lineRow(r, 278, 69, 50, 73);
+        pill(r, svg, 232, 60, 40, "#8FD3E3", "心理師", 72); lineRow(r, 278, 69, 50, 73);
         pill(r, svg, 232, 92, 40, "#F9C3DC", "個案", 74); lineRow(r, 278, 101, 56, 75); lineRow(r, 278, 115, 34, 76);
-        pill(r, svg, 232, 130, 40, "#8FD3E3", "諮商師", 77); lineRow(r, 278, 139, 44, 78);
+        pill(r, svg, 232, 130, 40, "#8FD3E3", "心理師", 77); lineRow(r, 278, 139, 44, 78);
         r.rect(110, 172, 140, 30, { fill: "#DDF3F7", fillStyle: "solid", seed: 79 }); txt(svg, 180, 192, "錄音不上傳 ✓", { size: 13, anchor: "middle", hand: true });
         break;
       case "proof":
-        win(r, svg, "① 校對");
-        pill(r, svg, 30, 52, 40, "#8FD3E3", "諮商師", 80); txt(svg, 78, 65, "今天想從哪裡開始聊呢？", { size: 12 });
+        win(r, svg, "2 校對");
+        pill(r, svg, 30, 52, 40, "#8FD3E3", "心理師", 80); txt(svg, 78, 65, "今天想從哪裡開始聊呢？", { size: 12 });
         pill(r, svg, 30, 82, 40, "#F9C3DC", "個案", 81); txt(svg, 78, 95, "最近報告一直趕不完，", { size: 12 });
         r.rect(196, 82, 46, 18, { fill: "#FFF3B8", fillStyle: "solid", stroke: "#C72A6E", seed: 82 }); txt(svg, 200, 95, "睡不好", { size: 12 });
         txt(svg, 248, 95, "…", { size: 12 }); txt(svg, 196, 116, "▲ 請檢查", { size: 10.5, fill: "#C72A6E" });
-        pill(r, svg, 30, 128, 40, "#8FD3E3", "諮商師", 83); txt(svg, 78, 141, "聽起來你很焦慮…", { size: 12 });
+        pill(r, svg, 30, 128, 40, "#8FD3E3", "心理師", 83); txt(svg, 78, 141, "聽起來你很焦慮…", { size: 12 });
         r.rect(30, 172, 300, 30, { fill: "#EAF7FA", fillStyle: "solid", seed: 84 }); r.path("M44 180 l12 7 l-12 7 z", { fill: INK, fillStyle: "solid", seed: 85 });
         r.line(70, 187, 250, 187, { strokeWidth: 3, seed: 86 }); r.circle(140, 187, 10, { fill: "#F24690", fillStyle: "solid", seed: 87 }); txt(svg, 290, 191, "1.25x", { size: 11, anchor: "middle", bold: true });
         break;
       case "export":
         r.rect(60, 20, 130, 186, { fill: "#fff", fillStyle: "solid", seed: 90 }); r.rect(60, 20, 130, 26, { fill: "#8FD3E3", fillStyle: "solid", seed: 91 }); txt(svg, 125, 38, "逐字稿.docx", { size: 11.5, anchor: "middle", bold: true });
-        txt(svg, 72, 66, "諮商師 1：…", { size: 11 }); txt(svg, 72, 86, "個案 1：…", { size: 11 }); txt(svg, 72, 106, "諮商師 2：…", { size: 11 }); txt(svg, 72, 126, "個案 2：…", { size: 11 });
+        txt(svg, 72, 66, "心理師 1：…", { size: 11 }); txt(svg, 72, 86, "個案 1：…", { size: 11 }); txt(svg, 72, 106, "心理師 2：…", { size: 11 }); txt(svg, 72, 126, "個案 2：…", { size: 11 });
         lineRow(r, 72, 146, 100, 92); lineRow(r, 72, 162, 80, 93);
         r.rect(214, 52, 120, 110, { fill: "#FFF3B8", fillStyle: "solid", seed: 94 }); txt(svg, 274, 74, "匯出前檢查", { size: 13, anchor: "middle", hand: true });
         ["姓名已替換", "檔名不含真名", "未附原始錄音"].forEach(function (s, i) { r.path("M226 " + (92 + i * 22) + " l5 5 l9 -10", { stroke: "#1F8FA6", strokeWidth: 2.6, seed: 95 + i }); txt(svg, 246, 98 + i * 22, s, { size: 11 }); });
         break;
       case "tag":
-        win(r, svg, "② 標記與學習");
+        win(r, svg, "3 標記");
         [["#8FD3E3", "開放式問句", 52], ["#F58AB8", "情感反映", 92], ["#43B5CF", "重述", 132]].forEach(function (a, i) { lineRow(r, 30, a[2] + 9, 170 - i * 20, 100 + i); pill(r, svg, 214 - i * 20 + 10, a[2], 76, a[0], a[1], 103 + i); });
         txt(svg, 30, 186, "★", { size: 22, fill: "#FFD84D", bold: true }); txt(svg, 54, 184, "重要片段", { size: 12, hand: true });
         r.rect(140, 168, 120, 26, { fill: "#EAF7FA", fillStyle: "hachure", seed: 106 }); txt(svg, 200, 186, "活動：空椅", { size: 11.5, anchor: "middle" });
         break;
       case "chart":
-        win(r, svg, "③ 分析圖表");
+        win(r, svg, "4 分析");
         r.arc(90, 128, 110, 110, -Math.PI / 2, 0.6, { fill: "#8FD3E3", fillStyle: "hachure", seed: 110 });
         r.arc(90, 128, 110, 110, 0.6, Math.PI * 1.5, { fill: "#F9C3DC", fillStyle: "zigzag", seed: 111 });
         [50, 80, 36, 64, 28].forEach(function (h, i) { r.rect(180 + i * 30, 190 - h, 20, h, { fill: ["#F58AB8", "#43B5CF", "#FFD84D", "#BFE7EF", "#8FD3E3"][i], fillStyle: "solid", seed: 112 + i }); });
@@ -400,7 +400,7 @@
         txt(svg, 259, 202, "用密碼加密", { size: 12, anchor: "middle" });
         break;
       case "codebook":
-        win(r, svg, "⑤ 編碼簿");
+        win(r, svg, "編碼簿");
         r.rect(30, 52, 110, 22, { fill: "#BFE7EF", fillStyle: "solid", seed: 140 }); txt(svg, 85, 68, "求助經驗", { size: 12, anchor: "middle" });
         [["被傾聽", 92], ["不想麻煩人", 124], ["找到資源", 156]].forEach(function (a, i) { r.path("M44 74 V" + (a[1] + 11) + " H70", { seed: 141 + i }); r.rect(70, a[1], 100, 22, { fill: "#EAF7FA", fillStyle: "solid", seed: 145 + i }); txt(svg, 120, a[1] + 15, a[0], { size: 11.5, anchor: "middle" }); });
         r.rect(200, 52, 130, 120, { fill: "#FFF3B8", fillStyle: "solid", seed: 150 }); txt(svg, 265, 74, "訪談大綱", { size: 13, anchor: "middle", hand: true }); lineRow(r, 214, 98, 100, 151); lineRow(r, 214, 118, 80, 152); lineRow(r, 214, 138, 94, 153);
@@ -443,16 +443,18 @@
       ["直接在 App 裡錄音", "用 Mac 的麥克風錄音並建立專案，錄音只存在你的電腦。"],
       ["常見音檔都能匯入", "MP3、M4A、WAV、FLAC、AAC，以及含聲音的 MP4。"],
       ["一次排好多個檔案", "批次匯入，電腦會一個接一個依序轉換。"],
+      ["專案總覽與資料夾", "逐字稿多了，可以分資料夾放，在總覽一次看到每一份。"],
       ["影片對照", "用 MP4／MOV 匯入的專案，可以另開一個影片視窗，跟著播放器同步顯示（靜音）。"]
     ] },
     { ic: "📝", bg: "#FFF3B8", t: "逐字稿與校對", d: "轉得出來，也要改得順手。", items: [
       ["在電腦上轉成繁體中文逐字稿", "主要針對繁體中文夾雜英文的對話，自動加上標點。"],
-      ["自動分辨說話者", "可選兩人會談、質性訪談、三人演練、伴侶諮商等類型；三人以上會用聲音特徵提示「這句可能是誰」。"],
+      ["自動分辨說話者", "告訴 App 有幾個人在說話，就會自動分好。完整模式可選個別諮商、伴侶諮商、團體諮商、諮商演練、質性訪談等類型，還會依聲音把句子分組，讓你一次確認一組。"],
       ["邊聽邊改", "點字跳播、0.5–2 倍速（聲音不變調），Enter 切段、段首 Backspace 併段，⌘Z 隨時復原。"],
       ["「請檢查」標記", "辨識比較沒把握的字會特別標出來，讓你優先校對；標準可以在設定調整。"],
       ["同音字建議與個人字庫", "點一個字可以看同音／近音候選；常用的專有名詞、諮商術語可以加進自己的字庫，字庫也能用來提示辨識。疑似打錯的術語會出現「疑似：…？」的建議，一鍵採用。"],
       ["說話者整理", "改派、整份對調、合併說話者；同一人連續說的話可以合併成一輪，也能在任意處再分開。"],
-      ["搜尋與取代", "在整份逐字稿裡找字、一次取代。"]
+      ["搜尋與取代", "在整份逐字稿裡找字、一次取代。"],
+      ["快速移動與鎖定", "長逐字稿旁邊有時間刻度，點一下或拖動就能快速移動；校對完可以鎖定，避免不小心改到。"]
     ] },
     { ic: "🏷️", bg: "#DDF3F7", t: "演練與學習", d: "把每次演練變成學習素材。", items: [
       ["助人技巧標記", "內建技巧清單，可以自己新增、排序、改顏色，也能匯入匯出整份清單。"],
@@ -480,7 +482,7 @@
       ["熱點圖", "編碼 × 個案、編碼 × 會談次數，點格子就看到引文。"],
       ["兩位編碼者", "各自編碼後合併，看兩人的一致程度（Cohen's kappa）和不一致的地方，再逐處決定採用哪一個。"]
     ] },
-    { ic: "📤", bg: "#FDE3EF", t: "匯出與分享", d: "需要序號；預覽與複製免費。", items: [
+    { ic: "📤", bg: "#FDE3EF", t: "匯出與分享", d: "需要序號；預覽免費。", items: [
       ["Word 逐字稿", "對話式逐字稿，每位說話者各自編號，附時間碼。"],
       ["三欄諮商分析表", "Word 或 Markdown，方便寫作業、準備督導。"],
       ["文字檔", "時間軸版、對話式 TXT，和含筆記的 Markdown。"],
