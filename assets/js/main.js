@@ -10,6 +10,9 @@
   document.querySelectorAll("[data-download]").forEach(function (a) {
     if (CFG.DOWNLOAD_URL) a.setAttribute("href", CFG.DOWNLOAD_URL);
   });
+  document.querySelectorAll("[data-win-download]").forEach(function (a) {
+    if (CFG.WINDOWS_DOWNLOAD_URL) a.setAttribute("href", CFG.WINDOWS_DOWNLOAD_URL);
+  });
   document.querySelectorAll("[data-contact]").forEach(function (a) {
     if (CFG.CONTACT_EMAIL) { a.href = "mailto:" + CFG.CONTACT_EMAIL; a.textContent = CFG.CONTACT_EMAIL; }
   });
@@ -440,7 +443,7 @@
   /* ---------- FEATURES ---------- */
   var FEATS = [
     { ic: "🎙️", bg: "#FDE3EF", t: "錄音與匯入", d: "把聲音帶進來。", items: [
-      ["直接在 App 裡錄音", "用 Mac 的麥克風錄音並建立專案，錄音只存在你的電腦。"],
+      ["直接在 App 裡錄音", "用電腦的麥克風錄音並建立專案，錄音只存在你的電腦。"],
       ["常見音檔都能匯入", "MP3、M4A、WAV、FLAC、AAC，以及含聲音的 MP4。"],
       ["一次排好多個檔案", "批次匯入，電腦會一個接一個依序轉換。"],
       ["專案總覽與資料夾", "逐字稿多了，可以分資料夾放，在總覽一次看到每一份。"],
@@ -449,7 +452,7 @@
     { ic: "📝", bg: "#FFF3B8", t: "逐字稿與校對", d: "轉得出來，也要改得順手。", items: [
       ["在電腦上轉成繁體中文逐字稿", "主要針對繁體中文夾雜英文的對話，自動加上標點。"],
       ["自動分辨說話者", "告訴 App 有幾個人在說話，就會自動分好。完整模式可選個別諮商、伴侶諮商、團體諮商、諮商演練、質性訪談等類型，還會依聲音把句子分組，讓你一次確認一組。"],
-      ["邊聽邊改", "點字跳播、0.5–2 倍速（聲音不變調），Enter 切段、段首 Backspace 併段，⌘Z 隨時復原。"],
+      ["邊聽邊改", "點字跳播、0.5–2 倍速（聲音不變調），Enter 切段、段首 Backspace 併段，⌘Z（Windows 是 Ctrl+Z）隨時復原。"],
       ["「請檢查」標記", "辨識比較沒把握的字會特別標出來，讓你優先校對；標準可以在設定調整。"],
       ["同音字建議與個人字庫", "點一個字可以看同音／近音候選；常用的專有名詞、諮商術語可以加進自己的字庫，字庫也能用來提示辨識。疑似打錯的術語會出現「疑似：…？」的建議，一鍵採用。"],
       ["說話者整理", "改派、整份對調、合併說話者；同一人連續說的話可以合併成一輪，也能在任意處再分開。"],
@@ -482,33 +485,28 @@
       ["熱點圖", "編碼 × 個案、編碼 × 會談次數，點格子就看到引文。"],
       ["兩位編碼者", "各自編碼後合併，看兩人的一致程度（Cohen's kappa）和不一致的地方，再逐處決定採用哪一個。"]
     ] },
-    { ic: "📤", bg: "#FDE3EF", t: "匯出與分享", d: "需要序號；預覽免費。", items: [
+    { ic: "📤", bg: "#FDE3EF", t: "匯出與分享", d: "可以免費匯出一份逐字稿，其他需要序號。", items: [
       ["Word 逐字稿", "對話式逐字稿，每位說話者各自編號，附時間碼。"],
       ["三欄諮商分析表", "Word 或 Markdown，方便寫作業、準備督導。"],
       ["文字檔", "時間軸版、對話式 TXT，和含筆記的 Markdown。"],
       ["給 AI 分析的文字檔", "已套用去識別規則的版本，方便貼給 AI 工具。"],
       ["研究成果", "引文報告（Word／Markdown）、編碼明細與次數表（CSV）。"],
-      ["加密分享檔", ".gig（逐字稿專案）與 .gigp（研究專案）用密碼加密，含音檔，對方用嘰哩呱啦開啟。"]
+      ["加密分享檔", ".gig（逐字稿專案）與 .gigp（研究專案）用密碼加密，含音檔，對方用嘰哩呱啦開啟，Mac 和 Windows 可以互相打開。"]
     ] },
     { ic: "🔒", bg: "#DDF3F7", t: "隱私與資料管理", d: "資料留在你手上。", items: [
-      ["全程在你的電腦上", "轉逐字稿、分析都在本機完成，錄音與逐字稿不上傳，沒有使用行為追蹤。"],
+      ["全程在你的電腦上", "轉逐字稿、分析都在本機完成，錄音與逐字稿不上傳，App 裡沒有使用行為追蹤。"],
       ["匯出前去識別檢查", "8 項確認清單，加上可自訂的替換規則。"],
       ["保留期限提醒", "替專案設定保留期限，到期提醒你處理。"],
       ["刪除", "刪除專案會一併清掉相關紀錄，並盡量覆寫錄音檔。"],
       ["完整備份（免費）", "整份資料備份到你選的資料夾；如果選到會同步雲端的資料夾，App 會提醒你。"]
-    ] },
-    { ic: "💻", bg: "#FFF3B8", t: "支援平台", d: "", items: [
-      ["Mac", "M 系列晶片、macOS 14 以上。"],
-      ["Windows <span class=\"badge-dev\">開發中</span>", "正在準備中，完成後會在這裡公告。"]
     ] }
   ];
   var grid = document.getElementById("featGrid");
   FEATS.forEach(function (c) {
-    var art = document.createElement("article"); art.className = "fcat";
-    var h = '<div class="fcat-h"><span class="fcat-ic" style="background:' + c.bg + '" aria-hidden="true">' + c.ic + "</span><h3>" + c.t + "</h3></div>";
-    if (c.d) h += '<p class="fdesc">' + c.d + "</p>";
-    c.items.forEach(function (it) { h += '<details class="fitem"><summary>' + it[0] + "</summary><p>" + it[1] + "</p></details>"; });
-    art.innerHTML = h; grid.appendChild(art);
+    var cat = document.createElement("details"); cat.className = "fcat";
+    var h = '<summary><span class="fcat-ic" style="background:' + c.bg + '" aria-hidden="true">' + c.ic + '</span><span class="fcat-t"><h3>' + c.t + '</h3><span class="fdesc">' + c.d + "</span></span></summary><ul>";
+    c.items.forEach(function (it) { h += "<li><strong>" + it[0] + "</strong>" + it[1] + "</li>"; });
+    cat.innerHTML = h + "</ul>"; grid.appendChild(cat);
   });
   var expandBtn = document.getElementById("expandAll");
   expandBtn.addEventListener("click", function () {
