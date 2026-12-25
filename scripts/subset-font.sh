@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p _work
 if [ ! -f _work/huninn.ttf ]; then
-  curl -sL -o _work/huninn.ttf "https://github.com/google/fonts/raw/main/ofl/huninn/Huninn-Regular.ttf"
+  curl -sL -o _work/huninn.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/huninn/Huninn-Regular.ttf"
 fi
 if [ ! -x _work/venv/bin/pyftsubset ]; then
   python3 -m venv _work/venv

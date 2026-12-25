@@ -11,13 +11,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>嘰哩呱啦 GiLiGowLa｜在自己電腦上完成的諮商逐字稿與質性研究工具（Mac）</title>
-<meta name="description" content="嘰哩呱啦是給諮商所學生、心理師與研究者用的 Mac 逐字稿工具：在你的電腦上轉逐字稿、邊聽邊校對、標記助人技巧、看分析圖表、做質性編碼。錄音與逐字稿不上傳。免費辨識、校稿、分析與學習，有匯出檔案的需求才需要付費。">
+<title>嘰哩呱啦 GiLiGowLa｜在自己電腦上完成的諮商逐字稿與質性研究工具（Mac、Windows）</title>
+<meta name="description" content="嘰哩呱啦是給諮商所學生、心理師與研究者用的 Mac／Windows 逐字稿工具：在你的電腦上轉逐字稿、邊聽邊校對、標記助人技巧、看分析圖表、做質性編碼。錄音與逐字稿不上傳。免費辨識、校稿、分析與學習，有匯出檔案的需求才需要付費。">
 <meta name="theme-color" content="#FCFEFD">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="嘰哩呱啦 GiLiGowLa｜諮商逐字稿與質性研究工具">
-<meta property="og:description" content="在自己的 Mac 上轉逐字稿、校對、標記、分析與質性編碼。錄音不上傳，免費辨識、校稿、分析與學習。">
+<meta property="og:description" content="在自己的電腦上轉逐字稿、校對、標記、分析與質性編碼。錄音不上傳，免費辨識、校稿、分析與學習。">
 <meta property="og:image" content="assets/img/og.png">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
@@ -76,7 +76,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a class="btn btn-ghost btn-lg" href="#workflows">看看怎麼用</a>
       </div>
       <ul class="hero-chips" aria-label="重點">
-        <li>Mac（M 系列晶片）</li><li>錄音不上傳</li><li>繁體中文夾英文</li><li>Windows 開發中</li>
+        <li>Mac 和 Windows 都能用</li><li>錄音不上傳</li><li>繁體中文夾英文</li>
       </ul>
     </div>
     <div class="hero-art" aria-hidden="true">
@@ -255,9 +255,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="wrap">
     <p class="kicker">完整功能清單</p>
     <h2 class="hand">裡面還有這些</h2>
-    <p class="lead">依用途分成幾類，點開每一項看看細節。<button type="button" class="linkish" id="expandAll">全部展開</button></p>
+    <p class="lead">依用途分成幾類，有興趣的再點開看細節。<button type="button" class="linkish" id="expandAll">全部展開</button></p>
     <div class="feat-grid" id="featGrid"></div>
-    <p class="tiny center">清單依目前的 Mac 版整理，之後會隨更新調整。</p>
+    <p class="tiny center">清單會隨更新調整。</p>
   </div>
 </section>
 
@@ -299,7 +299,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <ol class="footnotes">
       <li id="fn1">下載 App 需要網路。語音辨識等模型已經放在安裝檔裡，不用另外下載；裝好之後，轉逐字稿、分析和序號驗證都不需要連網。設定裡保留了一個可以自己填網址的「檢查更新」選項，目前沒有預設網址，不會自動連線。 <a href="#fnref1" aria-label="回到內文">↩</a></li>
-      <li>App 目前不另外替電腦裡的資料加密，建議開啟 macOS 的 FileVault（系統設定 → 隱私權與安全性 → FileVault），App 也會在沒開時提醒你。</li>
+      <li>App 目前不另外替電腦裡的資料加密，建議開啟電腦內建的硬碟加密：Mac 是 FileVault（系統設定 → 隱私權與安全性 → FileVault）；Windows 按「開始」搜尋「裝置加密」或「BitLocker」。App 也會在沒開時提醒你。</li>
     </ol>
   </div>
 </section>
@@ -307,70 +307,128 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 7. INSTALL -->
 <section id="install" class="sec sec-install">
   <div class="wrap">
-    <p class="kicker">安裝</p>
-    <h2 class="hand">三步驟裝好，只要做一次</h2>
-    <p class="lead">目前的安裝檔還沒有經過 Apple 簽章，所以第一次打開時 Mac 會跳出警告，照下面做就好。</p>
-    <div class="install-row">
-      <article class="icard">
-        <span class="inum">01</span>
-        <svg viewBox="0 0 240 150" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
-          <rect x="8" y="8" width="224" height="134" rx="12" fill="#fff"/><path d="M8 30 h224"/><circle cx="22" cy="19" r="3.5" fill="#F24690"/><circle cx="34" cy="19" r="3.5" fill="#FFD84D"/><circle cx="46" cy="19" r="3.5" fill="#43B5CF"/>
-          <rect x="34" y="56" width="50" height="50" rx="12" fill="#FFD84D"/><path d="M48 86 C46 74 54 68 62 70 C70 72 72 80 68 86 Z" fill="#fff"/>
-          <path d="M100 80 C120 66 140 66 156 78" fill="none" stroke="#F24690" stroke-width="4"/><path d="M148 70 l10 9 l-12 4" fill="none" stroke="#F24690" stroke-width="4"/>
-          <path d="M168 62 h22 l6 6 h22 v38 h-50z" fill="#8FD3E3"/><text x="193" y="124" font-size="11" text-anchor="middle" stroke="none" fill="#143A43">應用程式</text>
-          <text x="59" y="124" font-size="11" text-anchor="middle" stroke="none" fill="#143A43">嘰哩呱啦</text>
-        </g></svg>
-        <h3>拖進「應用程式」</h3>
-        <p>打開下載的 .dmg，把嘰哩呱啦拖進「應用程式」資料夾，再點兩下打開。看到「無法打開」的警告時，先按「完成」。</p>
+    <p class="kicker">下載與安裝</p>
+    <h2 class="hand">先看看你的電腦能不能用</h2>
+    <p class="lead">安裝檔比較大，因為語音辨識模型已經放在裡面。裝好之後不用連網，錄音也不用上傳。</p>
+    <!-- 發新版時要更新：版本號、安裝檔大小 -->
+    <div class="os-grid">
+      <article class="oscard os-mac">
+        <h3 class="hand">Mac 版 <span class="ver">1.0.1</span></h3>
+        <dl class="spec">
+          <div><dt>處理器</dt><dd>Apple 晶片（M 系列）</dd></div>
+          <div><dt>作業系統</dt><dd>macOS 14 以上</dd></div>
+          <div><dt>記憶體</dt><dd>建議 16 GB 以上</dd></div>
+          <div><dt>安裝檔</dt><dd>DMG・約 1.7 GB，含辨識模型</dd></div>
+          <div><dt>硬碟空間</dt><dd>建議預留 5 GB 以上</dd></div>
+        </dl>
+        <a class="btn btn-pink btn-lg" data-download href="https://github.com/tonywang10101/giligowla/releases/latest">下載 Mac 版</a>
+        <p class="os-how"><strong>怎麼裝：</strong>打開 .dmg，把嘰哩呱啦拖進「應用程式」，再點兩下打開。</p>
+        <p class="tiny">不支援 Intel 晶片的 Mac。記憶體較少也能用，只是可能比較慢。</p>
       </article>
-      <article class="icard">
-        <span class="inum">02</span>
-        <svg viewBox="0 0 240 150" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
-          <rect x="8" y="8" width="224" height="134" rx="12" fill="#fff"/><path d="M8 30 h224"/><circle cx="22" cy="19" r="3.5" fill="#F24690"/><circle cx="34" cy="19" r="3.5" fill="#FFD84D"/><circle cx="46" cy="19" r="3.5" fill="#43B5CF"/>
-          <path d="M80 30 v112"/>
-          <path d="M18 46 h50 M18 62 h44 M18 94 h48 M18 110 h40" stroke-width="5" stroke="#D5EEF2"/>
-          <rect x="12" y="70" width="66" height="16" rx="6" fill="#BFE7EF"/>
-          <text x="45" y="81.5" font-size="8" text-anchor="middle" stroke="none" fill="#143A43">隱私權與安全性</text>
-          <path d="M94 50 h90 M94 66 h120 M94 82 h70" stroke-width="5" stroke="#D5EEF2"/>
-          <rect x="94" y="96" width="126" height="34" rx="8" fill="#FFF3B8"/>
-          <text x="104" y="117" font-size="9" stroke="none" fill="#143A43">已阻擋「嘰哩呱啦」…</text>
-        </g></svg>
-        <h3>前往「隱私權與安全性」</h3>
-        <p>打開「系統設定 → 隱私權與安全性」，往下捲到「安全性」，會看到剛剛被擋下的嘰哩呱啦。</p>
-      </article>
-      <article class="icard">
-        <span class="inum">03</span>
-        <svg viewBox="0 0 240 150" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
-          <rect x="30" y="14" width="180" height="122" rx="14" fill="#fff"/>
-          <rect x="102" y="26" width="36" height="36" rx="9" fill="#FFD84D"/>
-          <path d="M64 76 h112" stroke-width="5" stroke="#D5EEF2"/>
-          <rect x="70" y="86" width="100" height="14" rx="5" fill="#EEF8FA"/><text x="80" y="97" font-size="9" stroke="none" fill="#143A43">● ● ● ● ● ●</text>
-          <rect x="52" y="108" width="62" height="20" rx="8" fill="#fff"/><text x="83" y="122" font-size="9" text-anchor="middle" stroke="none" fill="#143A43">取消</text>
-          <rect x="124" y="108" width="66" height="20" rx="8" fill="#F24690"/><text x="157" y="122" font-size="9" text-anchor="middle" stroke="none" fill="#143A43">強制打開</text>
-        </g></svg>
-        <h3>確認來源後按「強制打開」</h3>
-        <p>確認是嘰哩呱啦後，按「強制打開」（有些 macOS 版本寫「仍要打開」），再輸入這台電腦的登入密碼。之後就能正常點開了。</p>
+      <article class="oscard os-win">
+        <h3 class="hand">Windows 版 <span class="ver">1.1.0</span></h3>
+        <dl class="spec">
+          <div><dt>處理器</dt><dd>Intel／AMD 64 位元（x64）</dd></div>
+          <div><dt>作業系統</dt><dd>Windows 10 22H2 或 Windows&nbsp;11</dd></div>
+          <div><dt>記憶體</dt><dd>建議 16 GB 以上</dd></div>
+          <div><dt>安裝檔</dt><dd>約 1.7 GB，含辨識模型</dd></div>
+          <div><dt>硬碟空間</dt><dd>建議預留 5 GB 以上</dd></div>
+        </dl>
+        <a class="btn btn-pink btn-lg" data-win-download href="https://github.com/tonywang10101/giligowla/releases/latest">下載 Windows 版</a>
+        <p class="os-how"><strong>怎麼裝：</strong>點兩下安裝檔，照畫面按「下一步」，再從「開始」選單打開。</p>
+        <p class="tiny">不支援 ARM 處理器。沒有獨立顯示卡也能用，但是會慢很多：1 小時的錄音，我們的測試電腦用顯示卡約 18 分鐘，不用約 68 分鐘。</p>
       </article>
     </div>
-    <div class="mic-note">
-      <svg viewBox="0 0 60 60" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="44" height="36" rx="8" fill="#FFD84D"/><path d="M18 26 l7 6 l-7 6" fill="none"/><path d="M30 38 h12" fill="none"/></g></svg>
-      <p><strong>如果看到「已損毀，無法打開，你應該將其丟到垃圾桶」：</strong>檔案沒有壞，是因為目前還沒向 Apple 付費公證。把嘰哩呱啦拖進「應用程式」資料夾後，打開 Mac 的「終端機（Terminal）」（按 ⌘＋空白鍵搜尋 Terminal），貼上這行指令並按 Enter：<br><code>xattr -cr /Applications/GiLiGowLa.app</code><br>做一次就好，之後就能正常點兩下打開。</p>
-    </div>
-    <div class="mic-note">
-      <svg viewBox="0 0 60 60" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="8" width="16" height="28" rx="8" fill="#F24690"/><path d="M14 30 a16 16 0 0 0 32 0" fill="none"/><path d="M30 46 v8 M22 54 h16"/></g></svg>
-      <p><strong>最後一步：允許使用麥克風。</strong>第一次在 App 裡錄音時，Mac 會問能不能使用麥克風，按「允許」就好。錄音一樣只存在你的電腦裡。（如果不小心按了不允許，可以到「系統設定 → 隱私權與安全性 → 麥克風」打開。）</p>
-    </div>
-    <div class="dl-box">
-      <div>
-        <h3 class="hand">下載嘰哩呱啦（Mac）</h3>
-        <ul class="req">
-          <li>需要：<strong>M 系列晶片的 Mac</strong>、<strong>macOS 14 以上</strong></li>
-          <li>建議 16 GB 以上記憶體（較少也能用，App 會提醒速度可能較慢）</li>
-          <li>Windows 版開發中</li>
-        </ul>
-        <p class="tiny">下載頁會附上每個版本的 SHA-256 檢查碼，可以用來確認檔案是完整的原版、沒有被改過。</p>
-      </div>
-      <a class="btn btn-pink btn-lg" data-download href="https://github.com/tonywang10101/giligowla/releases/latest">前往下載頁</a>
+
+    <div class="help" id="install-help">
+      <h3 class="hand help-h">安裝時遇到問題？</h3>
+      <p class="help-lead">看到警告不用緊張，先找到和你畫面一樣的那一句，再點開照著做。</p>
+
+      <h4 class="help-os">Mac</h4>
+      <details class="qa"><summary>「Apple 無法驗證」，打不開</summary><div class="qa-body">
+        <p>目前的安裝檔還沒有經過 Apple 公證，第一次打開時會被擋下來。照這三步做一次就好。</p>
+        <div class="install-row">
+          <article class="icard">
+            <span class="inum">01</span>
+            <svg viewBox="0 0 240 150" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+              <rect x="8" y="8" width="224" height="134" rx="12" fill="#fff"/><path d="M8 30 h224"/><circle cx="22" cy="19" r="3.5" fill="#F24690"/><circle cx="34" cy="19" r="3.5" fill="#FFD84D"/><circle cx="46" cy="19" r="3.5" fill="#43B5CF"/>
+              <rect x="34" y="56" width="50" height="50" rx="12" fill="#FFD84D"/><path d="M48 86 C46 74 54 68 62 70 C70 72 72 80 68 86 Z" fill="#fff"/>
+              <path d="M100 80 C120 66 140 66 156 78" fill="none" stroke="#F24690" stroke-width="4"/><path d="M148 70 l10 9 l-12 4" fill="none" stroke="#F24690" stroke-width="4"/>
+              <path d="M168 62 h22 l6 6 h22 v38 h-50z" fill="#8FD3E3"/><text x="193" y="124" font-size="11" text-anchor="middle" stroke="none" fill="#143A43">應用程式</text>
+              <text x="59" y="124" font-size="11" text-anchor="middle" stroke="none" fill="#143A43">嘰哩呱啦</text>
+            </g></svg>
+            <h3>拖進「應用程式」</h3>
+            <p>確認嘰哩呱啦已經在「應用程式」資料夾，點兩下打開。看到「Apple 無法驗證」時按「完成」，不要按「丟到垃圾桶」。</p>
+          </article>
+          <article class="icard">
+            <span class="inum">02</span>
+            <svg viewBox="0 0 240 150" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+              <rect x="8" y="8" width="224" height="134" rx="12" fill="#fff"/><path d="M8 30 h224"/><circle cx="22" cy="19" r="3.5" fill="#F24690"/><circle cx="34" cy="19" r="3.5" fill="#FFD84D"/><circle cx="46" cy="19" r="3.5" fill="#43B5CF"/>
+              <path d="M80 30 v112"/>
+              <path d="M18 46 h50 M18 62 h44 M18 94 h48 M18 110 h40" stroke-width="5" stroke="#D5EEF2"/>
+              <rect x="12" y="70" width="66" height="16" rx="6" fill="#BFE7EF"/>
+              <text x="45" y="81.5" font-size="8" text-anchor="middle" stroke="none" fill="#143A43">隱私權與安全性</text>
+              <path d="M94 50 h90 M94 66 h120 M94 82 h70" stroke-width="5" stroke="#D5EEF2"/>
+              <rect x="94" y="96" width="126" height="34" rx="8" fill="#FFF3B8"/>
+              <text x="104" y="117" font-size="9" stroke="none" fill="#143A43">已阻擋「嘰哩呱啦」…</text>
+            </g></svg>
+            <h3>前往「隱私權與安全性」</h3>
+            <p>打開「系統設定 → 隱私權與安全性」，往下捲到「安全性」，會看到剛剛被擋下的嘰哩呱啦。</p>
+          </article>
+          <article class="icard">
+            <span class="inum">03</span>
+            <svg viewBox="0 0 240 150" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+              <rect x="30" y="14" width="180" height="122" rx="14" fill="#fff"/>
+              <rect x="102" y="26" width="36" height="36" rx="9" fill="#FFD84D"/>
+              <path d="M64 76 h112" stroke-width="5" stroke="#D5EEF2"/>
+              <rect x="70" y="86" width="100" height="14" rx="5" fill="#EEF8FA"/><text x="80" y="97" font-size="9" stroke="none" fill="#143A43">● ● ● ● ● ●</text>
+              <rect x="52" y="108" width="62" height="20" rx="8" fill="#fff"/><text x="83" y="122" font-size="9" text-anchor="middle" stroke="none" fill="#143A43">取消</text>
+              <rect x="124" y="108" width="66" height="20" rx="8" fill="#F24690"/><text x="157" y="122" font-size="9" text-anchor="middle" stroke="none" fill="#143A43">強制打開</text>
+            </g></svg>
+            <h3>確認來源後按「強制打開」</h3>
+            <p>按「強制打開」（有些版本寫「仍要打開」），跳出來的視窗再按一次，最後輸入這台電腦的登入密碼。之後就能正常點開了。</p>
+          </article>
+        </div>
+      </div></details>
+      <details class="qa"><summary>「已損毀，無法打開，你應該將其丟到垃圾桶」</summary><div class="qa-body">
+        <p>檔案通常沒有壞，也是因為還沒有經過 Apple 公證。</p>
+        <ol>
+          <li>先把嘰哩呱啦拖進「應用程式」資料夾。</li>
+          <li>按 ⌘＋空白鍵，搜尋「終端機」（Terminal）並打開。</li>
+          <li>貼上這行指令，按 Enter：<br><code>xattr -cr /Applications/GiLiGowLa.app</code></li>
+          <li>回到「應用程式」，點兩下打開。</li>
+        </ol>
+      </div></details>
+      <details class="qa"><summary>不小心按了不允許使用麥克風</summary><div class="qa-body">
+        <p>到「系統設定 → 隱私權與安全性 → 麥克風」，把嘰哩呱啦打開。只有在 App 裡錄音才需要麥克風，匯入錄音檔不用。</p>
+      </div></details>
+
+      <h4 class="help-os">Windows</h4>
+      <details class="qa"><summary>瀏覽器說「不常下載」，不讓我存</summary><div class="qa-body">
+        <p>新的安裝檔下載的人還不多，瀏覽器會先問一次。確認是從這個網站點過去下載的，再繼續：</p>
+        <ol>
+          <li>打開瀏覽器的下載清單，找到嘰哩呱啦的安裝檔。</li>
+          <li>Edge：按檔案旁邊的「⋯」，選「保留」；如果又問一次，按「顯示更多」，再選「仍要保留」。</li>
+          <li>Chrome：在下載清單點這個檔案，選擇保留。</li>
+        </ol>
+        <p class="tiny">按鈕的名稱可能因瀏覽器版本有一點不同。</p>
+      </div></details>
+      <details class="qa"><summary>藍色視窗「Windows 已保護您的電腦」</summary><div class="qa-body">
+        <p>這表示 Windows 還不認得這個安裝檔，不等於找到病毒。</p>
+        <ol>
+          <li>按「其他資訊」，看一下檔名是不是嘰哩呱啦（GiLiGowLa）的安裝檔。</li>
+          <li>確認沒錯，再按「仍要執行」。</li>
+        </ol>
+        <p><strong>不用關掉防毒軟體。</strong>如果畫面明確寫著發現病毒或惡意程式，請先停下來，截圖寄給我們。學校或機構的電腦可能不能自己安裝，要請管理的人幫忙。</p>
+      </div></details>
+      <details class="qa"><summary>「這台電腦缺少 Microsoft Edge WebView2」</summary><div class="qa-body">
+        <p>嘰哩呱啦要靠它顯示畫面，大部分的電腦本來就有。按「是」，會打開微軟的下載頁；裝好後，再點兩下嘰哩呱啦的安裝檔。</p>
+      </div></details>
+      <details class="qa"><summary>打得開，但是讀不到錄音檔</summary><div class="qa-body">
+        <p>如果你的 Windows 是 N 版，裡面沒有內建播放影音的元件。到 Windows「設定」搜尋「選用功能」，安裝「媒體功能套件」，再重新開機。</p>
+      </div></details>
+
+      <p class="help-foot">還是裝不起來？截圖寄到 <a href="mailto:giligowla.tool@gmail.com" data-contact>giligowla.tool@gmail.com</a>，截圖裡不要出現個案的資料。想確認檔案是不是原版，下載頁有每個版本的 SHA-256 檢查碼可以比對。</p>
     </div>
   </div>
 </section>
@@ -402,7 +460,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="year-note">一年方案：一次付清一年，以 10 個月計價（等於送 2 個月）</p>
         <ul>
           <li>解鎖所有匯出：Word、文字檔、研究成果、圖表檔、.gig／.gigp</li>
-          <li>一組序號最多可用在 2 台 Mac</li>
+          <li>一組序號最多可用在 2 台電腦</li>
           <li>序號在電腦上離線驗證，不用連網</li>
         </ul>
         <a class="btn btn-pink" href="#license">申請序號</a>
@@ -424,7 +482,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="soon">
       <span class="soon-i">🛒 <strong>買斷方案</strong>：之後規劃在 App Store 推出</span>
-      <span class="soon-i">🪟 <strong>Windows 版</strong>：開發中</span>
     </div>
   </div>
 </section>
@@ -438,7 +495,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>目前由人工處理：填好右邊的資料按「送出申請」就完成了。我們確認後會用 Email 回覆你序號與付款方式。大約需要一個工作日時間。</p>
       <div class="where">
         <h3>在哪裡找裝置碼？</h3>
-        <p id="deviceHint">打開「嘰哩呱啦APP」，到「設定 → 序號」（完整模式按「⚙ 設定」，精簡模式按右上角的 ⚙，或直接按 ⌘,），就會看到「這台 Mac 的裝置碼」，按「複製裝置碼」再貼過來。裝置碼長得像 GLG-XXXX-XXXX-XXXX-XXXX，不是 Mac 的序號。第一次匯出時跳出的序號視窗裡也看得到。</p>
+        <p id="deviceHint">打開「嘰哩呱啦APP」，到「設定 → 序號」（完整模式按「⚙ 設定」，精簡模式按右上角的 ⚙），按「複製裝置碼」再貼過來。裝置碼長得像 GLG-XXXX-XXXX-XXXX-XXXX，不是電腦本身的產品序號。要用在兩台電腦的話，第二台的裝置碼請寫在備註。第一次匯出時跳出的序號視窗裡也看得到。</p>
       </div>
       <p class="tiny">表單打不開或送不出去？也可以<a data-form-link href="https://docs.google.com/forms/d/e/1FAIpQLSeTY-1nwsTYj3MMoowkXz7g70kDBO1at9QMIlnKYI_K0zD7OA/viewform" target="_blank" rel="noopener">直接開啟申請表單</a>，或寫信到 <a href="mailto:giligowla.tool@gmail.com" data-contact>giligowla.tool@gmail.com</a>。</p>
     </div>
@@ -475,10 +532,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="kicker">常見問題</p>
     <h2 class="hand">大家常問</h2>
     <details class="qa"><summary>真的不用連網嗎？</summary><p>對。裝好之後，轉逐字稿、分析和序號驗證都在你的電腦上完成，錄音和逐字稿不會上傳；語音辨識模型已經包在安裝檔裡。只有下載 App 的時候需要網路。</p></details>
-    <details class="qa"><summary>我的 Mac 可以用嗎？</summary><p>需要 M 系列晶片的 Mac、macOS 14 以上。建議 16 GB 以上記憶體，較少也能用，只是轉逐字稿可能比較慢。目前不支援 Intel 晶片的 Mac。</p></details>
+    <details class="qa"><summary>我的電腦可以用嗎？</summary><p>可以對照<a href="#install">系統要求</a>。簡單說，M 系列晶片的 Mac（macOS 14 以上），或 64 位元的 Windows 10 22H2、Windows 11 都可以。</p></details>
     <details class="qa"><summary>精簡和完整模式差在哪裡？</summary><p>精簡模式只留下放進錄音、改字、匯出，適合只要逐字稿的時候；完整模式再加上標記、分析圖表、研究專案和資料夾。兩種模式用的是同一份資料，右上角隨時可以切換，價格也一樣。</p></details>
     <details class="qa"><summary>我在用 0.10.0，要怎麼更新？</summary><p>先在 App 裡做一次「完整備份」（免費），再關掉嘰哩呱啦，下載新版拖進「應用程式」並選「取代」。原本的資料會留著，更新後會直接進入完整模式。更新後的資料不能再用舊版打開，所以備份請先留著。</p></details>
-    <details class="qa"><summary>有 Windows 版嗎？</summary><p>Windows 版正在開發中，完成後會在這裡公告。</p></details>
+    <details class="qa"><summary>有 Windows 版嗎？</summary><p>有，和 Mac 版的功能一樣，.gig／.gigp 檔也可以互相打開。請到<a href="#install">下載與安裝</a>。</p></details>
     <details class="qa"><summary>辨識得準嗎？要等多久？</summary><p>主要針對繁體中文夾雜英文的對話。約 92 分鐘的錄音，約 23 分鐘轉完，約九成段落不用改字。實際結果會因錄音品質、口音和電腦規格而不同，App 會把比較沒把握的字標成「請檢查」，方便你優先校對。</p></details>
     <details class="qa"><summary>序號到期了怎麼辦？想退費呢？</summary><p>序號到期後只是不能匯出，已經存在 App 裡的資料、編輯和標記都還在，續約後就能繼續匯出。退費或其他問題，請來信 <a href="mailto:giligowla.tool@gmail.com">giligowla.tool@gmail.com</a>。</p></details>
     <details class="qa"><summary>電腦壞了或換電腦，資料會不見嗎？</summary><p>資料都存在你自己的電腦裡，所以建議定期用 App 的「完整備份」（免費）存到外接硬碟，並避免把備份放在會同步到雲端的資料夾。換電腦時，序號可以來信換發到新電腦。</p></details>
@@ -491,7 +548,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="wrap foot-in">
     <div>
       <p class="hand foot-brand">嘰哩呱啦 GiLiGowLa</p>
-      <p class="tiny">給諮商與質性研究的本機逐字稿工具・Mac 版</p>
+      <p class="tiny">給諮商與質性研究的本機逐字稿工具・Mac／Windows</p>
     </div>
     <div>
       <p>聯絡我們：<a href="mailto:giligowla.tool@gmail.com" data-contact>giligowla.tool@gmail.com</a></p>
