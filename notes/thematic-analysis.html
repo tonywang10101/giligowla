@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TL4HF5SJ');</script>
+<script>function gtag(){dataLayer.push(arguments);}gtag('js', new Date());</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主題分析怎麼做？從一句話到一個主題｜嘰哩呱啦學習筆記</title>
+<meta name="description" content="第一次做質性研究的主題分析？用四位虛構受訪者的話，看一句話怎麼變成編碼、類別和主題，附六個步驟和三個常見的卡關。">
+<link rel="canonical" href="https://tonywang10101.github.io/giligowla/notes/thematic-analysis.html">
+<meta name="theme-color" content="#FCFEFD">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="主題分析怎麼做？從一句話到一個主題">
+<meta property="og:description" content="第一次做質性研究的主題分析？用四位虛構受訪者的話，看一句話怎麼變成編碼、類別和主題，附六個步驟和三個常見的卡關。">
+<meta property="og:url" content="https://tonywang10101.github.io/giligowla/notes/thematic-analysis.html">
+<meta property="og:image" content="https://tonywang10101.github.io/giligowla/assets/img/og.png">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/huninn-subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/guide.css">
+<link rel="stylesheet" href="../assets/css/note.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "主題分析怎麼做？從一句話到一個主題", "description": "第一次做質性研究的主題分析？用四位虛構受訪者的話，看一句話怎麼變成編碼、類別和主題，附六個步驟和三個常見的卡關。", "inLanguage": "zh-Hant-TW", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@type": "Organization", "name": "嘰哩呱啦 GiLiGowLa", "url": "https://tonywang10101.github.io/giligowla/"}, "publisher": {"@type": "Organization", "name": "嘰哩呱啦 GiLiGowLa", "url": "https://tonywang10101.github.io/giligowla/"}, "image": "https://tonywang10101.github.io/giligowla/assets/img/og.png", "mainEntityOfPage": "https://tonywang10101.github.io/giligowla/notes/thematic-analysis.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "嘰哩呱啦", "item": "https://tonywang10101.github.io/giligowla/"}, {"@type": "ListItem", "position": 2, "name": "學習筆記", "item": "https://tonywang10101.github.io/giligowla/notes/"}, {"@type": "ListItem", "position": 3, "name": "主題分析怎麼做？從一句話到一個主題"}]}]</script>
+</head>
+<body class="guide">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TL4HF5SJ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip" href="#main">跳到主要內容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/></filter>
+  <symbol id="plumeria" viewBox="0 0 60 60">
+    <g stroke="#143A43" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M30 30 C22 18 24 6 32 6 C40 7 38 20 30 30Z" fill="#fff"/>
+      <path d="M30 30 C42 22 54 25 53 33 C51 41 39 37 30 30Z" fill="#fff"/>
+      <path d="M30 30 C38 42 34 54 26 52 C18 49 23 38 30 30Z" fill="#fff"/>
+      <path d="M30 30 C18 38 7 34 8 26 C10 18 21 22 30 30Z" fill="#fff"/>
+      <path d="M30 30 C20 25 16 13 22 10 C28 8 31 20 30 30Z" fill="#fff" opacity=".0"/>
+    </g>
+    <circle cx="30" cy="30" r="6" fill="#FFD84D" stroke="#143A43" stroke-width="2"/>
+  </symbol>
+  <symbol id="spark" viewBox="0 0 40 40"><path d="M20 3 C21 14 26 19 37 20 C26 21 21 26 20 37 C19 26 14 21 3 20 C14 19 19 14 20 3Z" fill="#FFD84D" stroke="#143A43" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a class="brand" href="../index.html" aria-label="嘰哩呱啦 首頁">
+      <svg class="brand-duck" viewBox="0 0 48 48" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M10 30 C8 20 16 12 25 13 C33 14 37 21 35 28 C42 27 44 33 40 38 C34 44 16 44 11 38 C9 35 9 33 10 30Z" fill="#FFD84D"/><path d="M33 19 L44 21 L34 25Z" fill="#FFD84D"/><circle cx="27" cy="19" r="2" fill="#143A43"/><path d="M17 31 C21 35 27 35 30 32" fill="none"/></g></svg>
+      <span class="brand-name">嘰哩呱啦</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="sr">選單</span><span aria-hidden="true">☰</span></button>
+    <nav id="nav-links" class="nav-links" aria-label="頁面導覽">
+      <a href="../guide.html">說明書</a><a href="./">學習筆記</a><a href="../guide.html#install">安裝</a><a href="../guide.html#words">名詞小字典</a>
+      <a class="btn btn-sm btn-pink" data-download href="https://github.com/tonywang10101/giligowla/releases/latest">免費下載</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="note">
+<header class="nhead"><div class="wrap">
+<p class="crumb"><a href="./">學習筆記</a></p>
+<h1 class="hand">主題分析怎麼做？<br>從一句話到一個主題</h1>
+<p class="promise">先替一句話取名字，再把像的放在一起，最後說出它們共同在講什麼。</p>
+<ol class="chain"><li><b>一句話</b><span>「督導還沒開口，我就先道歉了。」</span></li><li><b>編碼</b><span>先說自己不好</span></li><li><b>類別</b><span>在督導面前先保護自己</span></li><li><b>主題</b><span>學著讓別人看見自己還不會</span></li></ol>
+</div></header>
+<section class="gsec nmix"><div class="wrap">
+<h2 class="hand">四位實習生說的話</h2>
+<p class="lead">研究問題：第一次接案的實習生，怎麼經驗督導？</p>
+<div class="codes"><section class="r-sun"><h3 class="hand">在督導面前先保護自己</h3><ul><li><q>督導還沒開口，我就先道歉了。</q><b>先說自己不好</b><i>I1</i></li><li><q>我挑了一段比較順的帶去。</q><b>挑好看的給人看</b><i>I3</i></li></ul></section><section class="r-mint"><h3 class="hand">發現不會也可以說</h3><ul><li><q>他說他以前也會緊張，我就敢問了。</q><b>聽到對方也有過</b><i>I2</i></li><li><q>後來我直接說，這段我真的不知道。</q><b>說出不知道</b><i>I4</i></li></ul></section></div><p class="themeb"><b>主題</b><span class="hand">學著讓別人看見自己還不會</span>實習生一開始會把不會的地方藏起來。感覺到安全之後，才慢慢敢拿出來討論。</p>
+</div></section>
+<section class="gsec "><div class="wrap">
+<h2 class="hand">六個步驟</h2>
+<p class="lead">整理自 Braun 和 Clarke（2006）。實際做的時候會來來回回，不是一次走完。</p>
+<ol class="six"><li><b class="hand">熟悉資料</b>邊聽邊校對，讀個兩三遍，記下最初的想法。</li><li><b class="hand">開始編碼</b>替和研究問題有關的段落取短短的名字。</li><li><b class="hand">找出主題</b>把意思接近的編碼放在一起，試著說出共同點。</li><li><b class="hand">檢查主題</b>回頭讀引文和整份訪談，看看說不說得通。</li><li><b class="hand">定義和命名</b>用一兩句話說清楚這個主題在講什麼、不包含什麼。</li><li><b class="hand">寫成報告</b>挑能說明重點的引文，連回你的研究問題。</li></ol>
+</div></section>
+<section class="gsec nmix"><div class="wrap">
+<h2 class="hand">三個常見的卡關</h2>
+<div class="mixes"><section class="mix"><h3 class="hand">主題變成訪談大綱</h3><p>「督導經驗」只是一個話題，看不出你發現了什麼。主題要說得出一個想法。</p><dl><div><dt>比較像話題</dt><dd>督導經驗</dd></div><div class="good"><dt>比較像主題</dt><dd>學著讓別人看見自己還不會</dd></div></dl></section><section class="mix"><h3 class="hand">編碼取得太大</h3><p>編碼一開始可以小一點、具體一點，之後要合併很容易。</p><dl><div><dt>太大</dt><dd>焦慮</dd></div><div class="good"><dt>具體一點</dt><dd>督導開口前先道歉</dd></div></dl></section><section class="mix"><h3 class="hand">只看出現幾次</h3><p>很多人提到，值得多看一眼；只有一個人提到，也可能很重要。次數不能代替你的理由。</p><dl><div><dt>只有數字</dt><dd>有 3 個人提到，所以是主題。</dd></div><div class="good"><dt>說出理由</dt><dd>感覺安全之後才敢發問，正好回答了「實習生怎麼經驗督導」。</dd></div></dl></section></div>
+</div></section>
+<section class="gsec"><div class="wrap ntwo"><div><h2 class="hand">兩個人一起編碼？</h2><p>先各自編一小段，再對照哪裡不一樣。不一樣的地方通常最值得討論，常常是編碼的定義還不夠清楚。</p><p>要不要算一致程度，和你用的研究方法有關。有些主題分析的做法不強調這個數字，記得先和指導老師確認。</p></div><aside><h2 class="hand">在嘰哩呱啦裡這樣做</h2><ol class="gdo"><li>建立研究專案，選「主題分析」，放進校對好的訪談。</li><li>在「2 編碼」選取文字，貼上編碼。</li><li>到「3 歸類與主題」分組，替主題寫說明。</li><li>想到什麼就寫進「備忘錄」，之後寫論文會用到。</li></ol><p><a class="btn btn-sun" href="../guide.html#theme">看操作步驟</a></p></aside></div></section>
+<section class="gsec nref"><div class="wrap">
+<h2 class="hand">想再多讀一點</h2>
+<ul><li>Braun, V., &amp; Clarke, V. (2006). <a href="https://uwe-repository.worktribe.com/output/1043060/using-thematic-analysis-in-psychology">Using thematic analysis in psychology</a>. <i>Qualitative Research in Psychology, 3</i>(2), 77–101. 主題分析最常被引用的文章（英文）。</li></ul>
+<p class="tiny">例子裡的受訪者和引文都是虛構的，也只用了四句話來示範，真正的研究需要更完整的資料。做法請以你的研究方法和指導老師為準。</p>
+<nav class="more2" aria-label="接著讀"><b>接著讀</b><a href="de-identification.html">去識別不只是改名字</a><a href="helping-skills.html">助人技巧怎麼分？同一句話的四種回應</a></nav>
+</div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="hand foot-brand">嘰哩呱啦 GiLiGowLa</p>
+      <p class="tiny">有匯出檔案的需求才需要付費！其他功能都可以免費使用。</p>
+    </div>
+    <div>
+      <p>聯絡我們：<a href="mailto:giligowla.tool@gmail.com">giligowla.tool@gmail.com</a></p>
+      <p class="tiny">本頁人物與對話皆為虛構。</p>
+    </div>
+  </div>
+  <svg class="foot-flowers" viewBox="0 0 300 60" aria-hidden="true"><use href="#plumeria" x="10" y="6" width="44" height="44"/><use href="#spark" x="70" y="20" width="22" height="22"/><use href="#plumeria" x="110" y="10" width="36" height="36"/><use href="#spark" x="170" y="14" width="18" height="18"/><use href="#plumeria" x="210" y="4" width="50" height="50"/></svg>
+</footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/note.js"></script>
+</body>
+</html>

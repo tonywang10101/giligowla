@@ -15,7 +15,7 @@ fi
 _work/venv/bin/python - <<'PY'
 import pathlib
 chars=set()
-for p in ["index.html","guide.html","assets/js/guide.js","note-helping-skills.html","assets/js/main.js","assets/js/config.js","og.html"]:
+for p in ["index.html","guide.html","assets/js/guide.js",*map(str,sorted(pathlib.Path("notes").glob("*.html"))),"assets/js/main.js","assets/js/config.js","og.html"]:
     f=pathlib.Path(p)
     if f.exists(): chars|=set(f.read_text(encoding="utf-8"))
 chars|=set(chr(c) for c in range(0x20,0x7f))
