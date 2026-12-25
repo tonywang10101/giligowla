@@ -560,6 +560,7 @@
     // Google 表單不允許跨網域讀回應，所以用 no-cors：送得出去就當成功，連不上（例如離線）才走備援。
     fetch(CFG.FORM_ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: params.toString() })
       .then(function () {
+        if (window.giliTrack) window.giliTrack("license_apply");
         form.reset(); document.getElementById("studentNote").hidden = true;
         ok.classList.add("big");
         ok.textContent = "謝謝你！申請已經送出，我們會用 Email 回覆你序號與付款方式。幾天內沒收到的話，請寫信到 " + CFG.CONTACT_EMAIL + "。" +
