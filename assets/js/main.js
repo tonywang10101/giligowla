@@ -528,7 +528,7 @@
   function mailtoUrl(f) {
     var body = ["你好，我想申請嘰哩呱啦的序號。", "", "姓名：" + f.name, "Email：" + f.email, "裝置碼：" + f.device, "方案：" + f.plan];
     if (f.note) body.push("備註：" + f.note);
-    body.push("", "（這些資料只會用來寄送序號。）");
+    body.push("", "（這些資料只用來確認付款、學生資格和寄送序號。）");
     return "mailto:" + CFG.CONTACT_EMAIL + "?subject=" + encodeURIComponent(CFG.MAIL_SUBJECT || "嘰哩呱啦 序號申請") + "&body=" + encodeURIComponent(body.join("\n"));
   }
   form.addEventListener("submit", function (e) {
