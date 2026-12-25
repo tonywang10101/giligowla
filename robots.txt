@@ -1,0 +1,5 @@
+# 歡迎搜尋引擎與 AI 搜尋讀取
+User-agent: *
+Allow: /
+
+Sitemap: https://giligowla.com/sitemap.xml
