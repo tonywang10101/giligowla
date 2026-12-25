@@ -305,6 +305,11 @@ h1,h2,h3{line-height:1.3}
   .c-ratio{grid-column:span 5}.c-skills{grid-column:span 7}
   .c-transcript,.c-emotion{grid-column:span 12}
 }
+/* 選單剛好放得下的寬度：收窄間距，避免擠成兩行 */
+@media (min-width:861px) and (max-width:960px){
+  .nav-links{gap:0}
+  .nav-links a:not(.btn){padding:6px 7px}
+}
 @media (max-width:860px){
   .hero-grid{grid-template-columns:1fr}
   .hero h1{font-size:clamp(44px,14.2vw,94px)}
