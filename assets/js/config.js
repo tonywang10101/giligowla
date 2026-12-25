@@ -4,7 +4,7 @@
 window.GILI_CONFIG = {
   // 下載按鈕連到哪裡（GitHub Release 的「最新版」頁面）
   DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/latest",
-  // Windows 版下載按鈕（上架方式確定後改成 Microsoft Store 或安裝檔的網址）
+  // Windows 版下載按鈕（連到下載頁）
   WINDOWS_DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/latest",
 
   // 序號申請表單（Google 表單）。網頁會用 POST 把資料送到 formResponse。
