@@ -5,8 +5,8 @@ window.GILI_CONFIG = {
   // 首頁安裝區的兩個下載按鈕，按了直接下載安裝檔。
   // 連結裡有版本號：每次發新版都要改，index.html 的同兩個連結和版本號也要一起改。
   // 其他頁面的「免費下載」是跳到首頁的安裝區，不用改。
-  MAC_DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/download/v1.1.0/GiLiGowLa_1.1.0_aarch64.dmg",
-  WINDOWS_DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/download/v1.1.0/GiLiGowLa_1.1.0_x64-setup.exe",
+  MAC_DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/download/v1.1.1/GiLiGowLa_1.1.1_aarch64.dmg",
+  WINDOWS_DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/download/v1.1.1/GiLiGowLa_1.1.1_x64-setup.exe",
 
   // 序號申請表單（Google 表單）。網頁會用 POST 把資料送到 formResponse。
   // 留空 = 改成按送出時開啟預先填好的 Email（mailto:）。
