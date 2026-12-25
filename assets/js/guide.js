@@ -4,9 +4,7 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
-  // 下載連結和手機選單
-  var url = (window.GILI_CONFIG || {}).DOWNLOAD_URL;
-  if (url) $$("[data-download]").forEach(function (a) { a.href = url; });
+  // 手機選單
   var toggle = $(".nav-toggle"), links = $("#nav-links");
   function menu(open) { links.classList.toggle("open", open); toggle.setAttribute("aria-expanded", String(open)); }
   toggle.addEventListener("click", function () { menu(!links.classList.contains("open")); });

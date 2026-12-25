@@ -7,8 +7,8 @@
   var SVGNS = "http://www.w3.org/2000/svg";
 
   /* ---------- config wiring ---------- */
-  document.querySelectorAll("[data-download]").forEach(function (a) {
-    if (CFG.DOWNLOAD_URL) a.setAttribute("href", CFG.DOWNLOAD_URL);
+  document.querySelectorAll('[data-download="mac"]').forEach(function (a) {
+    if (CFG.MAC_DOWNLOAD_URL) a.setAttribute("href", CFG.MAC_DOWNLOAD_URL);
   });
   document.querySelectorAll("[data-win-download]").forEach(function (a) {
     if (CFG.WINDOWS_DOWNLOAD_URL) a.setAttribute("href", CFG.WINDOWS_DOWNLOAD_URL);

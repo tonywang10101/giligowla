@@ -58,7 +58,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="sr">選單</span><span aria-hidden="true">☰</span></button>
     <nav id="nav-links" class="nav-links" aria-label="頁面導覽">
       <a href="#demo">玩玩看</a><a href="guide.html">說明書</a><a href="#features">功能清單</a><a href="#privacy">隱私</a><a href="#install">安裝</a><a href="#pricing">價格</a>
-      <a class="btn btn-sm btn-pink" data-download href="https://github.com/tonywang10101/giligowla/releases/latest">免費下載</a>
+      <a class="btn btn-sm btn-pink" data-download href="#install">免費下載</a>
     </nav>
   </div>
 </header>
@@ -74,7 +74,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="promise">錄音和逐字稿都<mark class="hl">留在你的電腦</mark>，<span class="nb">不會上傳。</span></p>
       <p class="sub">把會談錄音變成好讀、好改、好分析的逐字稿。給諮商所學生、實務工作者與做質性研究的你，轉逐字稿、邊聽邊校對、標記助人技巧、看圖表、做質性編碼，都在同一個 App 裡完成。</p>
       <div class="cta-row">
-        <a class="btn btn-pink btn-lg" data-download href="https://github.com/tonywang10101/giligowla/releases/latest">免費下載使用</a>
+        <a class="btn btn-pink btn-lg" data-download href="#install">免費下載使用</a>
         <a class="btn btn-ghost btn-lg" href="#workflows">看看怎麼用</a>
       </div>
       <ul class="hero-chips" aria-label="重點">
@@ -316,7 +316,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="kicker">下載與安裝</p>
     <h2 class="hand">先看看你的電腦能不能用</h2>
     <p class="lead">安裝檔比較大，因為語音辨識模型已經放在裡面。裝好之後不用連網，錄音也不用上傳。</p>
-    <!-- 發新版時要更新：版本號、安裝檔大小 -->
+    <!-- 發新版時要更新：版本號、安裝檔大小、兩個下載連結（assets/js/config.js 也要一起改） -->
     <div class="os-grid">
       <article class="oscard os-mac">
         <h3 class="hand">Mac 版 <span class="ver">1.1.0</span></h3>
@@ -327,7 +327,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div><dt>安裝檔</dt><dd>DMG・約 1.7 GB，含辨識模型</dd></div>
           <div><dt>硬碟空間</dt><dd>建議預留 5 GB 以上</dd></div>
         </dl>
-        <a class="btn btn-pink btn-lg" data-download="mac" href="https://github.com/tonywang10101/giligowla/releases/latest">下載 Mac 版</a>
+        <a class="btn btn-pink btn-lg" data-download="mac" href="https://github.com/tonywang10101/giligowla/releases/download/v1.1.0/GiLiGowLa_1.1.0_aarch64.dmg">下載 Mac 版</a>
         <p class="os-how"><strong>怎麼裝：</strong>打開 .dmg，把嘰哩呱啦拖進「應用程式」，再點兩下打開。</p>
         <p class="tiny">不支援 Intel 晶片的 Mac。記憶體較少也能用，只是可能比較慢。</p>
       </article>
@@ -340,7 +340,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div><dt>安裝檔</dt><dd>約 1.7 GB，含辨識模型</dd></div>
           <div><dt>硬碟空間</dt><dd>建議預留 5 GB 以上</dd></div>
         </dl>
-        <a class="btn btn-pink btn-lg" data-win-download href="https://github.com/tonywang10101/giligowla/releases/latest">下載 Windows 版</a>
+        <a class="btn btn-pink btn-lg" data-win-download href="https://github.com/tonywang10101/giligowla/releases/download/v1.1.0/GiLiGowLa_1.1.0_x64-setup.exe">下載 Windows 版</a>
         <p class="os-how"><strong>怎麼裝：</strong>點兩下安裝檔，照畫面按「下一步」，再從「開始」選單打開。一開始會有十幾秒的英文小視窗（verifying installer），那是在檢查檔案，等它跑完就好。</p>
         <p class="tiny">不支援 ARM 處理器。Windows 11 還沒有實機測過，遇到問題請寫信告訴我們。沒有獨立顯示卡也能用，但是會慢很多：1 小時的錄音，我們的測試電腦用顯示卡約 18 分鐘，不用約 68 分鐘。</p>
       </article>
@@ -431,7 +431,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>嘰哩呱啦要靠它顯示畫面，大部分的電腦本來就有。按「是」，會打開微軟的下載頁；裝好後，再點兩下嘰哩呱啦的安裝檔。</p>
       </div></details>
 
-      <p class="help-foot">還是裝不起來？截圖寄到 <a href="mailto:giligowla.tool@gmail.com" data-contact>giligowla.tool@gmail.com</a>，截圖裡不要出現個案的資料。想確認檔案是不是原版，下載頁有每個版本的 SHA-256 檢查碼可以比對。</p>
+      <p class="help-foot">還是裝不起來？截圖寄到 <a href="mailto:giligowla.tool@gmail.com" data-contact>giligowla.tool@gmail.com</a>，截圖裡不要出現個案的資料。想確認檔案是不是原版，<a href="https://github.com/tonywang10101/giligowla/releases/latest">版本說明頁</a>有 SHA-256 檢查碼可以比對。</p>
     </div>
   </div>
 </section>

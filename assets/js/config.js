@@ -2,10 +2,11 @@
  * 嘰哩呱啦 landing page 設定 —— 要改連結或表單，只改這個檔案。
  */
 window.GILI_CONFIG = {
-  // 下載按鈕連到哪裡（GitHub Release 的「最新版」頁面）
-  DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/latest",
-  // Windows 版下載按鈕（連到下載頁）
-  WINDOWS_DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/latest",
+  // 首頁安裝區的兩個下載按鈕，按了直接下載安裝檔。
+  // 連結裡有版本號：每次發新版都要改，index.html 的同兩個連結和版本號也要一起改。
+  // 其他頁面的「免費下載」是跳到首頁的安裝區，不用改。
+  MAC_DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/download/v1.1.0/GiLiGowLa_1.1.0_aarch64.dmg",
+  WINDOWS_DOWNLOAD_URL: "https://github.com/tonywang10101/giligowla/releases/download/v1.1.0/GiLiGowLa_1.1.0_x64-setup.exe",
 
   // 序號申請表單（Google 表單）。網頁會用 POST 把資料送到 formResponse。
   // 留空 = 改成按送出時開啟預先填好的 Email（mailto:）。
