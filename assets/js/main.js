@@ -485,7 +485,7 @@
       ["熱點圖", "編碼 × 個案、編碼 × 會談次數，點格子就看到引文。"],
       ["兩位編碼者", "各自編碼後合併，看兩人的一致程度（Cohen's kappa）和不一致的地方，再逐處決定採用哪一個。"]
     ] },
-    { ic: "📤", bg: "#FDE3EF", t: "匯出與分享", d: "可以免費匯出一份逐字稿，其他需要序號。", items: [
+    { ic: "📤", bg: "#FDE3EF", t: "匯出與分享", d: "可以直接匯出一份逐字稿，其他用免費序號解鎖。", items: [
       ["Word 逐字稿", "對話式逐字稿，每位說話者各自編號，附時間碼。"],
       ["三欄諮商分析表", "Word 或 Markdown，方便寫作業、準備督導。"],
       ["文字檔", "時間軸版、對話式 TXT，和含筆記的 Markdown。"],
@@ -516,19 +516,20 @@
     expandBtn.textContent = anyClosed ? "全部收合" : "全部展開";
   });
 
+  /* ---------- SUPPORT ---------- */
+  if (/^https:\/\//.test(CFG.SUPPORT_URL || "")) {
+    document.querySelector("[data-support-link]").href = CFG.SUPPORT_URL;
+    document.getElementById("support").hidden = false;
+  }
+
   /* ---------- LICENSE FORM ---------- */
   document.querySelectorAll("[data-form-link]").forEach(function (a) { if (CFG.FORM_VIEW_URL) a.href = CFG.FORM_VIEW_URL; });
   var form = document.getElementById("licenseForm");
   
-  form.querySelectorAll('input[name="plan"]').forEach(function (r) {
-    r.addEventListener("change", function () { document.getElementById("studentNote").hidden = !(r.hasAttribute("data-student")); });
-  });
-  function isStudent(plan) { return /^學生方案/.test(plan || ""); }
-  var PLANS = CFG.PLAN_VALUES || ["一般方案（每月 NT$300）", "學生方案（每月 NT$150）"];
   function mailtoUrl(f) {
-    var body = ["你好，我想申請嘰哩呱啦的序號。", "", "姓名：" + f.name, "Email：" + f.email, "裝置碼：" + f.device, "方案：" + f.plan];
+    var body = ["你好，我想申請嘰哩呱啦的序號。", "", "姓名：" + f.name, "Email：" + f.email, "裝置碼：" + f.device, "方案：" + CFG.PLAN_LABEL];
     if (f.note) body.push("備註：" + f.note);
-    body.push("", "（這些資料只用來確認付款、學生資格和寄送序號。）");
+    body.push("", "（這些資料只用來寄送和重新核發序號。）");
     return "mailto:" + CFG.CONTACT_EMAIL + "?subject=" + encodeURIComponent(CFG.MAIL_SUBJECT || "嘰哩呱啦 序號申請") + "&body=" + encodeURIComponent(body.join("\n"));
   }
   form.addEventListener("submit", function (e) {
@@ -536,10 +537,8 @@
     var err = document.getElementById("formErr"), ok = document.getElementById("formOk");
     var btn = form.querySelector('button[type="submit"]');
     err.textContent = ""; ok.textContent = ""; ok.classList.remove("big");
-    var planEl = form.querySelector('input[name="plan"]:checked');
     var f = { name: form.name.value.trim(), email: form.email.value.trim(), device: form.device.value.trim(),
-      plan: planEl ? planEl.value : PLANS[0], note: form.note.value.trim() };
-    if (PLANS.indexOf(f.plan) < 0) f.plan = PLANS[0];
+      note: form.note.value.trim() };
     var problems = [];
     [["name", !f.name, "請填姓名"], ["email", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email), "請填正確的 Email"],
      ["device", !f.device, "請填裝置碼"]].forEach(function (c) {
@@ -555,16 +554,16 @@
     var map = CFG.FORM_FIELDS || {};
     var params = new URLSearchParams();
     params.append(map.name, f.name); params.append(map.email, f.email); params.append(map.device, f.device);
-    params.append(map.plan, f.plan); if (f.note) params.append(map.note, f.note);
+    params.append(map.plan, CFG.PLAN_VALUE);
+    var note = (CFG.NOTE_TAG || "") + f.note; if (note) params.append(map.note, note);
     btn.disabled = true; btn.textContent = "送出中…";
     // Google 表單不允許跨網域讀回應，所以用 no-cors：送得出去就當成功，連不上（例如離線）才走備援。
     fetch(CFG.FORM_ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: params.toString() })
       .then(function () {
         if (window.giliTrack) window.giliTrack("license_apply");
-        form.reset(); document.getElementById("studentNote").hidden = true;
+        form.reset();
         ok.classList.add("big");
-        ok.textContent = "謝謝你！申請已經送出，我們會用 Email 回覆你序號與付款方式。幾天內沒收到的話，請寫信到 " + CFG.CONTACT_EMAIL + "。" +
-        (isStudent(f.plan) ? "\n" + f.plan + "：請另外把學生證（照片即可）寄到 " + CFG.CONTACT_EMAIL + "，信裡附上你填表用的 Email。" : "");
+        ok.textContent = "謝謝你！申請已經送出，我們會用 Email 把序號寄給你。幾天內沒收到的話，請寫信到 " + CFG.CONTACT_EMAIL + "。";
       })
       .catch(function () {
         err.innerHTML = "";
