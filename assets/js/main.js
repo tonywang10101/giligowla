@@ -569,7 +569,7 @@
         err.innerHTML = "";
         err.appendChild(document.createTextNode("沒有送出成功（可能是網路問題）。正在改用 Email 開啟，也可以"));
         var a = document.createElement("a"); a.href = CFG.FORM_VIEW_URL || "#"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "直接開啟申請表單";
-        err.appendChild(a); err.appendChild(document.createTextNode("。"));
+        err.appendChild(a); err.appendChild(document.createTextNode("（「方案」請選「活動方案」，不用付款）。"));
         window.location.href = mailtoUrl(f);
       })
       .then(function () { btn.disabled = false; btn.textContent = "送出申請"; });
