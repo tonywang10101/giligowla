@@ -31,7 +31,7 @@ window.GILI_CONFIG = {
   PLAN_LABEL: "公開測試免費序號（3 個月）",
 
   // 贊助頁網址（https 開頭）。留空 = 首頁不顯示贊助區塊。
-  // Portaly 頁面能收贊助之後，填 "https://portaly.cc/giligowla"；index.html 的品項和金額要和那邊一致。
+  // Portaly 頁面能收贊助之後，填 "https://portaly.cc/giligowla/support"；index.html 的品項和金額要和那邊一致。
   SUPPORT_URL: "",
 
   // 聯絡信箱與 mailto 備援信的主旨
