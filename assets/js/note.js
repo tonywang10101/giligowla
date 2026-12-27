@@ -9,10 +9,13 @@
   }
   var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"][data-tab]'));
   var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"][data-panel]'));
+  var book = document.querySelector(".fbook");
   if (tabs.length && panels.length) {
+    var hasTab = function (key) {
+      return tabs.some(function (t) { return t.getAttribute("data-tab") === key; });
+    };
     var activate = function (key, updateHash) {
-      var found = tabs.some(function (t) { return t.getAttribute("data-tab") === key; });
-      if (!found) key = tabs[0].getAttribute("data-tab");
+      if (!hasTab(key)) key = tabs[0].getAttribute("data-tab");
       tabs.forEach(function (t) {
         var on = t.getAttribute("data-tab") === key;
         t.setAttribute("aria-selected", String(on));
@@ -23,6 +26,20 @@
       });
       if (updateHash && history.replaceState) {
         history.replaceState(null, "", "#" + key);
+      }
+    };
+    var scrollToBook = function () {
+      if (!book) return;
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      requestAnimationFrame(function () {
+        book.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      });
+    };
+    var openFromHash = function () {
+      var key = location.hash ? location.hash.slice(1) : "";
+      if (key && hasTab(key)) {
+        activate(key, false);
+        scrollToBook();
       }
     };
     tabs.forEach(function (t, i) {
@@ -40,11 +57,7 @@
         }
       });
     });
-    if (location.hash) {
-      activate(location.hash.slice(1), false);
-    }
-    window.addEventListener("hashchange", function () {
-      if (location.hash) activate(location.hash.slice(1), false);
-    });
+    openFromHash();
+    window.addEventListener("hashchange", openFromHash);
   }
 })();

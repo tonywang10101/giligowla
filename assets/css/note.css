@@ -1,7 +1,9 @@
 /* 學習筆記。要和 style.css、guide.css 一起用。 */
 .nhead{background:var(--mint);border-bottom:2.5px solid var(--ink);padding:26px 0 44px}
-.crumb{margin:0 0 18px}
-.crumb a{color:var(--ink)}
+.crumb{margin:0 0 18px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;font-size:15.5px;line-height:1.5}
+.crumb a{color:var(--ink);font-weight:700;text-underline-offset:3px}
+.crumb-sep{color:var(--ink);opacity:.55;user-select:none}
+.crumb [aria-current="page"]{color:var(--ink);opacity:.82}
 .nhead h1{font-size:clamp(34px,5.4vw,62px);line-height:1.25;margin:0;text-wrap:balance}
 .quote{margin:26px 0 0;background:#fff;border:2.5px solid var(--ink);border-radius:26px 26px 26px 6px;padding:18px 26px 22px;box-shadow:var(--shadow);max-width:860px}
 .quote figcaption{font-weight:700}
@@ -108,7 +110,7 @@
 .nstart-h h2{font-size:clamp(28px,3.4vw,38px);margin:0}
 .nstart-h p{margin:0;color:var(--ink2)}
 .ntag{display:inline-block;font-family:var(--hand);font-size:14px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:1px 10px;margin:0 0 10px}
-.fbook{display:grid;grid-template-columns:minmax(0,1fr) 76px;align-items:start}
+.fbook{display:grid;grid-template-columns:minmax(0,1fr) 76px;align-items:start;scroll-margin-top:88px}
 .fpages{position:relative;z-index:2;min-width:0}
 .fpanel{background:var(--fb);border:2.5px solid var(--ink);border-radius:24px 6px 24px 24px;padding:26px 28px 30px;box-shadow:var(--shadow);min-height:650px}
 .fpanel[hidden]{display:none}
