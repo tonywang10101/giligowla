@@ -86,8 +86,8 @@
         });
       });
       if (pool.length >= 3) {
-        var prevKey = "";
-        try { prevKey = sessionStorage.getItem("giligowla_start_picks") || ""; } catch (e) {}
+        var shuffleBtn = document.querySelector(".nshuffle");
+        var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         var shuffle = function (arr) {
           var copy = arr.slice();
           for (var j = copy.length - 1; j > 0; j--) {
@@ -96,37 +96,79 @@
           }
           return copy;
         };
-        var picked = null, pickedKey = "";
-        for (var attempt = 0; attempt < 6; attempt++) {
-          var candidate = shuffle(pool).slice(0, 3);
-          var key = candidate.map(function (c) { return c.href; }).sort().join("|");
-          if (key !== prevKey || attempt === 5) {
-            picked = candidate;
-            pickedKey = key;
-            break;
+        var pickThree = function () {
+          var prevKey = "";
+          try { prevKey = sessionStorage.getItem("giligowla_start_picks") || ""; } catch (e) {}
+          var picked = null, pickedKey = "";
+          for (var attempt = 0; attempt < 6; attempt++) {
+            var candidate = shuffle(pool).slice(0, 3);
+            var key = candidate.map(function (c) { return c.href; }).sort().join("|");
+            if (key !== prevKey || attempt === 5) {
+              picked = candidate;
+              pickedKey = key;
+              break;
+            }
           }
+          try { sessionStorage.setItem("giligowla_start_picks", pickedKey); } catch (e) {}
+          return picked;
+        };
+        var renderCards = function (items) {
+          startList.textContent = "";
+          items.forEach(function (item) {
+            var li = document.createElement("li");
+            li.className = item.color;
+            var a = document.createElement("a");
+            a.href = item.href;
+            var tag = document.createElement("span");
+            tag.className = "ntag";
+            tag.textContent = item.tag;
+            var h2 = document.createElement("h2");
+            h2.className = "hand";
+            h2.innerHTML = item.titleHTML;
+            var p = document.createElement("p");
+            p.textContent = item.desc;
+            a.appendChild(tag);
+            a.appendChild(h2);
+            a.appendChild(p);
+            li.appendChild(a);
+            startList.appendChild(li);
+          });
+        };
+        var shuffling = false;
+        var runShuffle = function () {
+          if (shuffling) return;
+          var finalPick = pickThree();
+          if (reduceMotion) {
+            renderCards(finalPick);
+            return;
+          }
+          shuffling = true;
+          if (shuffleBtn) shuffleBtn.disabled = true;
+          startList.classList.remove("is-dealing", "is-shuffling");
+          void startList.offsetWidth;
+          startList.classList.add("is-shuffling");
+          setTimeout(function () {
+            renderCards(shuffle(pool).slice(0, 3));
+            startList.classList.remove("is-shuffling");
+            void startList.offsetWidth;
+            startList.classList.add("is-shuffling");
+          }, 150);
+          setTimeout(function () {
+            renderCards(finalPick);
+            startList.classList.remove("is-shuffling");
+            void startList.offsetWidth;
+            startList.classList.add("is-dealing");
+          }, 320);
+          setTimeout(function () {
+            startList.classList.remove("is-dealing");
+            shuffling = false;
+            if (shuffleBtn) shuffleBtn.disabled = false;
+          }, 680);
+        };
+        runShuffle();
+        if (shuffleBtn) {
+          shuffleBtn.addEventListener("click", runShuffle);
         }
-        try { sessionStorage.setItem("giligowla_start_picks", pickedKey); } catch (e) {}
-        startList.textContent = "";
-        picked.forEach(function (item) {
-          var li = document.createElement("li");
-          li.className = item.color;
-          var a = document.createElement("a");
-          a.href = item.href;
-          var tag = document.createElement("span");
-          tag.className = "ntag";
-          tag.textContent = item.tag;
-          var h2 = document.createElement("h2");
-          h2.className = "hand";
-          h2.innerHTML = item.titleHTML;
-          var p = document.createElement("p");
-          p.textContent = item.desc;
-          a.appendChild(tag);
-          a.appendChild(h2);
-          a.appendChild(p);
-          li.appendChild(a);
-          startList.appendChild(li);
-        });
       }
     }
   }

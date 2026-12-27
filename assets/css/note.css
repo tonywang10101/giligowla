@@ -106,9 +106,32 @@
 
 /* 學習筆記首頁：推薦開始讀＋筆記本側邊索引標籤夾 */
 .nstart{background:var(--sun-l);border-bottom:2.5px solid var(--ink);padding:34px 0 42px}
-.nstart-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin-bottom:18px}
+.nstart-h{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin-bottom:18px}
 .nstart-h h2{font-size:clamp(28px,3.4vw,38px);margin:0}
-.nstart-h p{margin:0;color:var(--ink2)}
+.nstart-h p{margin:4px 0 0;color:var(--ink2)}
+.nshuffle{font-family:var(--hand);font-size:16px;color:var(--ink);background:#fff;border:2.5px solid var(--ink);border-radius:999px;padding:6px 16px;box-shadow:3px 3px 0 var(--ink);cursor:pointer;transition:transform .12s,box-shadow .12s,background .12s}
+.nshuffle:hover{background:var(--sun);transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.nshuffle:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.nshuffle:disabled{opacity:.65;cursor:default}
+.nstart .nlist.is-shuffling li{animation:nshuffle-riffle .22s ease-in-out}
+.nstart .nlist.is-shuffling li:nth-child(1){--sx:14px;--sr:-2.5deg}
+.nstart .nlist.is-shuffling li:nth-child(2){--sx:0px;--sr:2deg}
+.nstart .nlist.is-shuffling li:nth-child(3){--sx:-14px;--sr:-2deg}
+.nstart .nlist.is-dealing li{animation:nshuffle-deal .26s cubic-bezier(.22,1.28,.36,1) both}
+.nstart .nlist.is-dealing li:nth-child(2){animation-delay:55ms}
+.nstart .nlist.is-dealing li:nth-child(3){animation-delay:110ms}
+@keyframes nshuffle-riffle{
+  0%{transform:translate(0,0) rotate(0)}
+  50%{transform:translate(var(--sx,0),-5px) rotate(var(--sr,0)) scale(.97)}
+  100%{transform:translate(0,0) rotate(0)}
+}
+@keyframes nshuffle-deal{
+  0%{opacity:.25;transform:translateY(12px) rotate(-1.6deg) scale(.96)}
+  100%{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .nstart .nlist.is-shuffling li,.nstart .nlist.is-dealing li{animation:none}
+}
 .ntag{display:inline-block;font-family:var(--hand);font-size:14px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:1px 10px;margin:0 0 10px}
 .fbook{display:grid;grid-template-columns:minmax(0,1fr) 76px;align-items:start;scroll-margin-top:88px}
 .fpages{position:relative;z-index:2;min-width:0}
