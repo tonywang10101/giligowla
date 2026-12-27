@@ -102,34 +102,38 @@
 .nidx{padding:40px 0}
 @media (max-width:860px){.nlist br{display:none}}
 
-/* 學習筆記首頁：推薦開始讀＋四個分類資料夾 */
+/* 學習筆記首頁：推薦開始讀＋四個資料夾分頁（Chrome 頁籤風） */
 .nstart{background:var(--sun-l);border-bottom:2.5px solid var(--ink);padding:34px 0 42px}
 .nstart-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin-bottom:18px}
 .nstart-h h2{font-size:clamp(28px,3.4vw,38px);margin:0}
 .nstart-h p{margin:0;color:var(--ink2)}
 .ntag{display:inline-block;font-family:var(--hand);font-size:14px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:1px 10px;margin:0 0 10px}
-.fbar{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
-.fbtn{display:inline-flex;align-items:center;gap:6px;font-family:var(--hand);font-size:17px;color:var(--ink);background:#fff;border:2.5px solid var(--ink);border-radius:999px;padding:6px 16px;cursor:pointer;box-shadow:2px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s,background .12s}
-.fbtn:hover{transform:translate(-1px,-1px);box-shadow:3px 4px 0 var(--ink);background:var(--sun-l)}
-.fbtn[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:none;transform:translate(1px,1px)}
-.fbtn span{font-size:13.5px;opacity:.85}
-.folders{display:grid;gap:34px}
-.folder[hidden]{display:none}
-.ftab{display:inline-flex;align-items:center;gap:10px;background:var(--ft);border:2.5px solid var(--ink);border-bottom:0;border-radius:18px 18px 0 0;padding:9px 22px 8px;position:relative;z-index:2;margin-bottom:-2.5px}
-.ftab h2{font-size:25px;line-height:1.2;margin:0}
-.fcount{font-family:var(--hand);font-size:14px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:1px 10px}
-.fbody{background:var(--fb);border:2.5px solid var(--ink);border-radius:0 24px 24px 24px;padding:22px 24px 26px;box-shadow:var(--shadow)}
-.fdesc{margin:0 0 18px;color:var(--ink2)}
-.folder .nlist a{background:#fff}
+.fdeck{margin:0}
+.ftabs{display:flex;align-items:flex-end;gap:6px;padding:0 18px;position:relative;z-index:3;margin-bottom:-2.5px}
+.ftab-btn{flex:none;display:inline-flex;align-items:center;gap:8px;font-family:var(--hand);font-size:21px;line-height:1.2;color:var(--ink);
+  background:var(--ft);border:2.5px solid var(--ink);border-radius:18px 18px 0 0;
+  padding:10px 20px 8px;cursor:pointer;position:relative;
+  opacity:.82;transition:opacity .14s,padding .14s,background .14s}
+.ftab-btn:hover{opacity:1;padding-top:12px}
+.ftab-btn[aria-selected="true"]{opacity:1;background:var(--fb);border-bottom-color:var(--fb);padding:13px 22px 11px}
+.fcount{font-family:var(--hand);font-size:13.5px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:0 9px;line-height:1.45}
+.ftab-btn[aria-selected="true"] .fcount{background:var(--ft)}
+.fpanel{position:relative;z-index:2;background:var(--fb);border:2.5px solid var(--ink);border-radius:24px;padding:24px 26px 28px;box-shadow:var(--shadow)}
+.fpanel[hidden]{display:none}
+.fdesc{margin:0 0 20px;color:var(--ink2)}
+.fpanel .nlist a{background:#fff}
 .fnum{display:inline-block;font-family:var(--hand);font-size:15px;background:var(--ft);border:2px solid var(--ink);border-radius:999px;padding:0 10px;margin:0 0 10px}
-.nlist .fsoon{grid-column:span 4;border:2.5px dashed var(--ink);border-radius:24px;padding:24px;background:rgba(255,255,255,.55);display:flex;flex-direction:column;justify-content:center}
+.nlist .fsoon{grid-column:span 4;border:2.5px dashed var(--ink);border-radius:24px;padding:24px;background:rgba(255,255,255,.65);display:flex;flex-direction:column;justify-content:center}
 .fsoon h3{font-size:22px;margin:0 0 6px}
 .fsoon p{margin:0;color:var(--ink2);font-size:15.5px}
-.f-pink{--ft:var(--pink-l);--fb:#FFF7FA}
+.f-pink{--ft:var(--pink-l);--fb:#FFF5F9}
 .f-sun{--ft:var(--sun);--fb:#FFFBEB}
-.f-mint{--ft:var(--mint-l);--fb:#F2FBFD}
+.f-mint{--ft:var(--mint-l);--fb:#EFFBFD}
 .f-violet{--ft:#E9E4F8;--fb:#F6F4FC}
 @media (max-width:860px){
-  .fbody{padding:18px 16px 20px}
+  .ftabs{padding:0 8px;gap:4px;flex-wrap:wrap}
+  .ftab-btn{font-size:17px;padding:8px 12px 7px;gap:6px}
+  .ftab-btn[aria-selected="true"]{padding:10px 14px 9px}
+  .fpanel{padding:18px 16px 22px;border-radius:18px}
   .nlist .fsoon{grid-column:1/-1}
 }
