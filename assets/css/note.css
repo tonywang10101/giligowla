@@ -16,7 +16,7 @@
 .resp .say{background:#fff;border:2.5px solid var(--ink);border-radius:18px 18px 6px 18px;padding:10px 16px;font-size:19px;font-weight:600}
 .resp mark{background:none;color:inherit;font-weight:700;text-decoration:underline var(--sun) 6px;text-underline-offset:3px;text-decoration-skip-ink:none}
 .r-sun .heard mark{text-decoration-color:#E0A800}
-.heard b,.next b{display:block}
+.heard b:first-child,.next b:first-child{display:block}
 .nmix{background:var(--sky-l);border-block:2.5px solid var(--ink)}
 .mixes{display:grid;gap:28px}
 .mix{display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4px 36px;align-items:start}
@@ -31,7 +31,7 @@
 .ntwo h2{font-size:clamp(28px,3.2vw,38px)}
 .quiz{margin:0;padding-left:1.4em;display:grid;gap:22px}
 .quiz p{margin:0}
-.quiz p b{margin-right:.7em}
+.quiz .lab{margin-right:.7em}
 .quiz summary{cursor:pointer;font-weight:700;color:#C72A6E;padding:8px 0;width:fit-content}
 .quiz details p{background:var(--mint-l);border-radius:12px;padding:10px 14px}
 .gdo{padding-left:1.4em;margin:0 0 16px}
@@ -65,7 +65,7 @@
 .sheet>div+div{border-top:2px dashed #C9E6EC}
 .sheet dt{font-weight:700}
 .sheet dd,.sheet dd p{margin:0}
-.sheet dd p b{margin-right:.7em}
+.sheet .lab{margin-right:.7em}
 .mix .good{box-shadow:inset 0 0 0 2.5px var(--ink)}
 .gsec:not(.nmix) .mix dl div{background:var(--sky-l)}
 .gsec:not(.nmix) .mix dl .good{background:var(--sun-l)}
@@ -80,8 +80,8 @@
 .themeb .hand{display:block;font-size:27px;line-height:1.4}
 .six{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 32px}
 .six li{counter-increment:s}
-.six b{display:block;font-size:22px;font-weight:400}
-.six b::before{content:counter(s) ". "}
+.six>li>b:first-child{display:block;font-size:22px;font-weight:400}
+.six>li>b:first-child::before{content:counter(s) ". "}
 .more2{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px;padding-top:18px;border-top:2px dashed var(--ink)}
 .more2 a{font-weight:700;color:var(--ink)}
 .nidx h1{font-size:clamp(52px,7.5vw,92px);line-height:1.05}
@@ -182,3 +182,23 @@
 
 /* 最後更新時間 */
 .ndate{margin:10px 0 0;font-size:15.5px;color:var(--ink)}
+
+/* 筆記感：螢光筆、便條框、條列 */
+.note mark.hl{background:linear-gradient(transparent 52%,#FFE45C 52%,#FFE45C 94%,transparent 94%);color:inherit;padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note .nhead mark.hl{background:linear-gradient(transparent 48%,var(--sun) 48%,var(--sun) 94%,transparent 94%);border-radius:0}
+.resp mark.hl{font-weight:inherit;text-decoration:none}
+.r-sun mark.hl{background:linear-gradient(transparent 52%,#fff 52%,#fff 94%,transparent 94%)}
+.eng{font-size:.86em;font-weight:400;color:var(--ink2)}
+.nbox{position:relative;max-width:860px;margin:38px 0 4px;padding:26px 24px 18px;background:var(--nb);border:2.5px solid var(--ink);border-radius:4px 18px 18px 18px;box-shadow:4px 5px 0 rgba(20,58,67,.16)}
+.nbox>b.hand{position:absolute;left:16px;top:-18px;background:var(--nt);border:2.5px solid var(--ink);border-radius:999px;padding:1px 16px;font-size:18px;line-height:1.6}
+.nbox p{margin:0}
+.n-key{--nb:#FFF9DA;--nt:var(--sun)}
+.n-tip{--nb:#EFFBFD;--nt:#9BDDEB}
+.n-cmp{--nb:#F6F4FC;--nt:#D5CBF3}
+.n-warn{--nb:#FFF3F8;--nt:#FFC0DA}
+.pts{list-style:none;counter-reset:p;margin:8px 0;padding:0;display:grid;gap:8px}
+.pts li{counter-increment:p;position:relative;padding-left:34px}
+.pts li::before{content:counter(p);position:absolute;left:0;top:.22em;width:23px;height:23px;border:2px solid var(--ink);border-radius:50%;background:#fff;font:400 14px/19px var(--hand);text-align:center}
+@media (max-width:560px){.nbox{padding:24px 16px 14px}}
+.r-lime{--c:#E4F2C4}
+.f-lime{--ft:#CFE8A0;--fb:#F8FCEE}
