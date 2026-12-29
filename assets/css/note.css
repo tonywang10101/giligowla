@@ -172,3 +172,10 @@
   .fpanel{padding:18px 16px 22px;border-radius:18px;min-height:0}
   .nlist .fsoon{grid-column:1/-1}
 }
+
+/* 長文章開頭的快速跳轉 */
+.njump{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:26px}
+.njump a{display:inline-block;background:#fff;color:var(--ink);font-weight:700;text-decoration:none;border:2.5px solid var(--ink);border-radius:999px;padding:7px 18px}
+.njump a.on{background:var(--sun);box-shadow:3px 3px 0 var(--ink)}
+.njump a:hover{background:var(--sun)}
+.note h2[id]{scroll-margin-top:88px}
