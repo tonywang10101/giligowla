@@ -10,7 +10,10 @@
   document.querySelectorAll('[data-download="mac"]').forEach(function (a) {
     if (CFG.MAC_DOWNLOAD_URL) a.setAttribute("href", CFG.MAC_DOWNLOAD_URL);
   });
-  document.querySelectorAll("[data-win-download]").forEach(function (a) {
+  document.querySelectorAll('[data-win-download="store"]').forEach(function (a) {
+    if (CFG.WINDOWS_STORE_URL) a.setAttribute("href", CFG.WINDOWS_STORE_URL);
+  });
+  document.querySelectorAll('[data-win-download="file"]').forEach(function (a) {
     if (CFG.WINDOWS_DOWNLOAD_URL) a.setAttribute("href", CFG.WINDOWS_DOWNLOAD_URL);
   });
   document.querySelectorAll("[data-contact]").forEach(function (a) {
