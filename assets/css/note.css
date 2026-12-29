@@ -179,3 +179,6 @@
 .njump a.on{background:var(--sun);box-shadow:3px 3px 0 var(--ink)}
 .njump a:hover{background:var(--sun)}
 .note h2[id]{scroll-margin-top:88px}
+
+/* 最後更新時間 */
+.ndate{margin:10px 0 0;font-size:15.5px;color:var(--ink)}
