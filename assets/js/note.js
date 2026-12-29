@@ -62,7 +62,7 @@
 
     var startList = document.querySelector(".nstart .nlist");
     if (startList) {
-      var colorMap = { "f-pink": "r-pink", "f-sun": "r-sun", "f-mint": "r-mint", "f-violet": "r-violet", "f-lime": "r-lime" };
+      var colorMap = { "f-pink": "r-pink", "f-sun": "r-sun", "f-mint": "r-mint", "f-violet": "r-violet" };
       var pool = [];
       panels.forEach(function (panel) {
         var catTitle = panel.querySelector(".fpanel-h h2");

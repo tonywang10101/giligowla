@@ -200,5 +200,13 @@
 .pts li{counter-increment:p;position:relative;padding-left:34px}
 .pts li::before{content:counter(p);position:absolute;left:0;top:.22em;width:23px;height:23px;border:2px solid var(--ink);border-radius:50%;background:#fff;font:400 14px/19px var(--hand);text-align:center}
 @media (max-width:560px){.nbox{padding:24px 16px 14px}}
-.r-lime{--c:#E4F2C4}
-.f-lime{--ft:#CFE8A0;--fb:#F8FCEE}
+
+/* 隨機抽選的卡片顏色＝分類標籤的顏色 */
+.nstart .r-sun{--c:var(--sun)}
+
+/* 資料夾永遠比標籤長，最後一個標籤不會凸出圓角 */
+@media (min-width:861px){
+  .fbook{align-items:stretch}
+  .fpages{display:grid;grid-template-columns:minmax(0,1fr)}
+  .ftabs{align-self:start;padding-bottom:44px}
+}
