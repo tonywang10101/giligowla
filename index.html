@@ -324,7 +324,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- 發新版時要更新：版本號、安裝檔大小、兩個下載連結（assets/js/config.js 也要一起改） -->
     <div class="os-grid">
       <article class="oscard os-mac">
-        <h3 class="hand">Mac 版 <span class="ver">1.2.0</span></h3>
+        <h3 class="hand">Mac 版 <span class="ver">1.3.14</span></h3>
         <dl class="spec">
           <div><dt>處理器</dt><dd>Apple 晶片（M 系列）</dd></div>
           <div><dt>作業系統</dt><dd>macOS 14 以上</dd></div>
@@ -332,12 +332,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div><dt>安裝檔</dt><dd>DMG・約 1.7 GB，含辨識模型</dd></div>
           <div><dt>硬碟空間</dt><dd>建議預留 5 GB 以上</dd></div>
         </dl>
-        <a class="btn btn-pink btn-lg" data-download="mac" href="https://github.com/tonywang10101/giligowla/releases/download/v1.2.0/GiLiGowLa_1.2.0_aarch64.dmg">下載 Mac 版</a>
+        <a class="btn btn-pink btn-lg" data-download="mac" href="https://github.com/tonywang10101/giligowla/releases/download/v1.3.14/GiLiGowLa_1.3.14_aarch64.dmg">下載 Mac 版</a>
         <p class="os-how"><strong>怎麼裝：</strong>打開 .dmg，把嘰哩呱啦拖進「應用程式」，再點兩下打開。</p>
         <p class="tiny">不支援 Intel 晶片的 Mac。記憶體較少也能用，只是可能比較慢。</p>
       </article>
       <article class="oscard os-win">
-        <h3 class="hand">Windows 版 <span class="ver">1.2.0</span></h3>
+        <h3 class="hand">Windows 版 <span class="ver">1.3.14</span></h3>
         <dl class="spec">
           <div><dt>處理器</dt><dd>Intel／AMD 64 位元（x64）</dd></div>
           <div><dt>作業系統</dt><dd>Windows 10 22H2 或 Windows&nbsp;11</dd></div>
@@ -346,7 +346,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div><dt>硬碟空間</dt><dd>建議預留 5 GB 以上</dd></div>
         </dl>
         <a class="btn btn-pink btn-lg" data-win-download="store" href="https://apps.microsoft.com/detail/9nbc84zx2464" target="_blank" rel="noopener">從 Microsoft Store 安裝</a>
-        <p class="os-alt">商店打不開，或人不在台灣？<a data-win-download="file" href="https://github.com/tonywang10101/giligowla/releases/download/v1.2.0/GiLiGowLa_1.2.0_x64-setup.exe">下載安裝檔</a></p>
+        <p class="os-alt">商店打不開，或人不在台灣？<a data-win-download="file" href="https://github.com/tonywang10101/giligowla/releases/download/v1.3.14/GiLiGowLa_1.3.14_x64-setup.exe">下載安裝檔</a></p>
         <p class="os-how"><strong>怎麼裝：</strong>在商店按「安裝」，下載完再從「開始」選單打開，之後有新版也會由商店更新。已經用安裝檔裝過的人可以繼續用，不用重裝。</p>
         <p class="tiny">不支援 ARM 處理器。沒有獨立顯示卡也能用，但是會慢很多：1 小時的錄音，我們的測試電腦用顯示卡約 18 分鐘，不用約 68 分鐘。</p>
       </article>
@@ -542,6 +542,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <details class="qa"><summary>辨識得準嗎？要等多久？</summary><p>主要針對繁體中文夾雜英文的對話。約 92 分鐘的錄音，約 23 分鐘轉完，約九成段落不用改字。實際結果會因錄音品質、口音和電腦規格而不同，App 會把比較沒把握的字標成「請檢查」，方便你優先校對。</p></details>
     <details class="qa"><summary>不用序號就能匯出的那一份怎麼算？</summary><p>每台電腦可以直接匯出一份逐字稿，Mac 和 Windows 都有，不用序號。你第一次按「免費匯出這一份」或複製內容時，就會固定是那一份，之後同一份可以一直重複匯出、換格式或複製。內建示範專案的逐字稿不算在內，可以先拿它試試看。其他逐字稿、研究專案、.gig／.gigp 和分析圖表的匯出，就需要序號，公開測試期間可以免費申請。</p></details>
     <details class="qa"><summary>序號到期了怎麼辦？</summary><p>公開測試序號可以用 3 個月。到期後只是不能匯出（不用序號的那一份還是可以），已經存在 App 裡的資料、編輯和標記都還在。公開測試期間，到期後填一份<a href="https://docs.google.com/forms/d/e/1FAIpQLSdg-26hbRlmT5kZ3UF_axAW4Mx4AV8FVvVkRUlpDSR_wT25KQ/viewform" target="_blank" rel="noopener">使用回饋表單</a>，跟我們說說使用體驗，我們會用 Email 寄新的序號給你。有問題也可以寫信到 <a href="mailto:giligowla.tool@gmail.com">giligowla.tool@gmail.com</a>。</p></details>
+    <details class="qa"><summary>從舊版更新，資料會不見嗎？</summary><p>不會。直接安裝新版就好，逐字稿和標記都會留著。更新前建議先做一次「完整備份」，因為新版打開過的資料，舊版就不能再打開了。</p></details>
     <details class="qa"><summary>公開測試到什麼時候？之後會收費嗎？</summary><p>結束日期和之後的收費方式都還沒決定，確定後會公告在官網。</p></details>
     <details class="qa"><summary>電腦壞了或換電腦，資料會不見嗎？</summary><p>資料都存在你自己的電腦裡，所以建議定期用 App 的「完整備份」（免費）存到外接硬碟，並避免把備份放在會同步到雲端的資料夾。之後在「設定」選「從備份還原」，就能放回來。逐字稿有加密的話，要用復原碼打開，復原碼弄丟了沒有人能補發。換電腦時，序號可以來信換發到新電腦。</p></details>
   </div>
