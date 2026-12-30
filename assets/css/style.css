@@ -150,9 +150,9 @@ h1,h2,h3{line-height:1.3}
 .tabs{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 0}
 .tab{font-family:var(--hand);font-size:20px;border:2.5px solid var(--ink);border-bottom:none;border-radius:18px 18px 0 0;padding:10px 20px;background:#fff;cursor:pointer;color:var(--ink);position:relative;top:3px}
 .tab[aria-selected="true"]{z-index:2}
-.t-pink[aria-selected="true"]{background:var(--pink-l)} .t-mint[aria-selected="true"]{background:var(--mint-l)} .t-violet[aria-selected="true"]{background:var(--violet-l)}
+.t-pink[aria-selected="true"]{background:var(--pink-l)} .t-mint[aria-selected="true"]{background:var(--mint-l)} .t-sun[aria-selected="true"]{background:var(--sun-l)} .t-violet[aria-selected="true"]{background:var(--violet-l)}
 .flow{border:2.5px solid var(--ink);border-radius:0 24px 24px 24px;padding:24px;background:var(--pink-l);box-shadow:var(--shadow);position:relative;z-index:1}
-.flow.f-practice{background:var(--mint-l)} .flow.f-research{background:var(--violet-l)}
+.flow.f-practice{background:var(--mint-l)} .flow.f-process{background:var(--sun-l)} .flow.f-research{background:var(--violet-l)}
 .flow-intro{margin:0 0 14px;font-size:18px}
 .steps{list-style:none;display:flex;gap:8px;padding:0;margin:0 0 18px;flex-wrap:wrap}
 .steps li{flex:1 1 140px}
@@ -195,7 +195,11 @@ h1,h2,h3{line-height:1.3}
 .p1{background:var(--mint-l)} .p2{background:var(--sky-l)} .p3{background:var(--sun-l)} .p4{background:var(--pink-l)}
 .ethics{background:#fff;border:3px dashed var(--pink);border-radius:22px;padding:18px 22px}
 .ethics ul{margin:0;padding-left:1.2em}
-.ethics li{margin:.3em 0}
+.norms{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 32px;margin:14px 0 16px}
+.norms div:last-child{grid-column:1/-1}
+.norms dt{font-weight:700;margin-bottom:.15em}
+.norms dd{margin:0}
+.norms cite{display:block;font-style:normal;font-size:14px;margin-top:.2em}
 .footnotes{font-size:14px;color:var(--ink2);margin-top:18px;padding-left:1.3em}
 .footnotes li{margin:.3em 0}
 
@@ -338,6 +342,7 @@ h1,h2,h3{line-height:1.3}
   .wrap{padding:0 16px}
   .sec{padding:54px 0}
   .priv-grid{grid-template-columns:1fr}
+  .norms{grid-template-columns:1fr}
   .dash-grid{padding:12px;gap:12px}
   .dash-pill{margin-left:0}
   .feat-grid{grid-template-columns:1fr}

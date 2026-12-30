@@ -73,7 +73,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="sticker sticker-mint rot-l">嘰哩呱啦｜諮商逐字稿工具</p>
       <h1 class="hand"><span class="h1-line">你們的對話，</span><span class="h1-line">只屬於你們</span></h1>
       <p class="promise">錄音和逐字稿都<mark class="hl">留在你的電腦</mark>，<span class="nb">不會上傳。</span></p>
-      <p class="sub">把會談錄音變成好讀、好改、好分析的逐字稿。給諮商所學生、實務工作者與做質性研究的你，轉逐字稿、邊聽邊校對、標記助人技巧、看圖表、做質性編碼，都在同一個 App 裡完成。</p>
+      <p class="sub">把會談錄音變成好讀、好改、好分析的逐字稿。給諮商所學生、實務工作者與做質性研究的你，轉逐字稿、邊聽邊校對、標記助人技巧、寫歷程分析、做質性編碼，都在同一個 App 裡完成。</p>
       <div class="cta-row">
         <a class="btn btn-pink btn-lg" data-download href="#install">免費下載使用</a>
         <a class="btn btn-ghost btn-lg" href="#workflows">看看怎麼用</a>
@@ -218,7 +218,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="mode-sum">所有功能都打開。</p>
         <ul>
           <li>角色、校對、標記、分析、匯出，五個步驟照著走</li>
-          <li>助人技巧標記、分析圖表和質性研究專案</li>
+          <li>助人技巧標記、分析圖表、歷程分析與個案報告、質性研究專案</li>
           <li>資料夾、專案總覽與批次轉換，適合管理很多份逐字稿</li>
           <li>4 人以上的錄音也可以</li>
         </ul>
@@ -230,12 +230,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 4. WORKFLOWS -->
 <section id="workflows" class="sec sec-flow">
   <div class="wrap">
-    <p class="kicker">三種常見用法</p>
+    <p class="kicker">四種常見用法</p>
     <h2 class="hand">你想拿它來做什麼？</h2>
-    <div class="tabs" role="tablist" aria-label="三種工作流程">
+    <div class="tabs" role="tablist" aria-label="四種工作流程">
       <button role="tab" id="tab-a" aria-controls="panel-flow" aria-selected="true" class="tab t-pink" data-flow="transcript">📝 逐字稿</button>
       <button role="tab" id="tab-b" aria-controls="panel-flow" aria-selected="false" class="tab t-mint" data-flow="practice" tabindex="-1">🎧 演練學習</button>
-      <button role="tab" id="tab-c" aria-controls="panel-flow" aria-selected="false" class="tab t-violet" data-flow="research" tabindex="-1">🔍 質性研究</button>
+      <button role="tab" id="tab-c" aria-controls="panel-flow" aria-selected="false" class="tab t-sun" data-flow="process" tabindex="-1">🌱 歷程分析</button>
+      <button role="tab" id="tab-d" aria-controls="panel-flow" aria-selected="false" class="tab t-violet" data-flow="research" tabindex="-1">🔍 質性研究</button>
     </div>
     <div class="flow" id="panel-flow" role="tabpanel" aria-labelledby="tab-a">
       <p class="flow-intro" id="flowIntro"></p>
@@ -287,8 +288,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
       <article class="priv p3">
         <svg viewBox="0 0 80 80" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="18" y="36" width="44" height="34" rx="6" fill="#FFD84D"/><path d="M28 36 v-8 a12 12 0 0 1 24 0 v8" fill="none"/><circle cx="40" cy="52" r="4" fill="#143A43"/></g></svg>
-        <h3>分享檔用密碼加密</h3>
-        <p>要把逐字稿專案或研究專案交給督導、共同研究者時，可以存成用密碼加密的 .gig／.gigp 檔，對方也用嘰哩呱啦開啟。</p>
+        <h3>資料可以加密</h3>
+        <p>逐字稿、標記和筆記可以在 App 裡加密，金鑰只在你的電腦。<sup><a href="#fn2" id="fnref2">2</a></sup>要交給督導或共同研究者時，可以存成用密碼加密的 .gig／.gigp 檔。</p>
       </article>
       <article class="priv p4">
         <svg viewBox="0 0 80 80" aria-hidden="true"><g filter="url(#wobble)" stroke="#143A43" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="14" y="16" width="52" height="50" rx="6" fill="#fff"/><path d="M14 30 h52" /><path d="M28 10 v12 M52 10 v12"/><path d="M30 46 l8 8 l14 -14" fill="none" stroke="#F24690" stroke-width="4"/></g></svg>
@@ -297,16 +298,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
     </div>
     <div class="ethics">
-      <p class="sticker sticker-sun rot-r">小提醒</p>
-      <ul>
-        <li><strong>錄音前，先取得當事人的同意</strong>，並說明錄音的用途與保存方式。</li>
-        <li><strong>交出去之前，記得去識別</strong>：姓名、學校、工作單位、特殊經歷都要處理。</li>
-        <li>保存和刪除請依你的學校、實習或服務機構的規定。工具能幫忙，倫理判斷還是在你手上。</li>
-      </ul>
+      <p class="sticker sticker-sun rot-r">守則和法規怎麼說</p>
+      <dl class="norms">
+        <div><dt>錄音前先說明，取得同意</dt><dd>執行業務要取得當事人或法定代理人的同意，並告知他們的權益。請說清楚錄音的用途、誰會聽到、保存多久。<cite><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020098" target="_blank" rel="noopener">《心理師法》第 19 條</a></cite></dd></div>
+        <div><dt>錄音檔也是諮商資料</dt><dd>錄音、錄影和電子檔，都要和紀錄一樣妥善保管，沒有同意不能給別人。<cite><a href="https://www.tcpu.org.tw/legal-and-ethical-complaints/5-professional-ethics-code-for-counseling-psychologists-of-the-national-federation-of-counseling-psychologists-association-of-the-republic-of-china.html" target="_blank" rel="noopener">諮商心理師公會全聯會《諮商心理師專業倫理守則》第 10 條</a></cite></dd></div>
+        <div><dt>帶去督導前，先去識別</dt><dd>讓個案知道你正在接受督導，也知道督導會看到什麼；資料先拿掉能認出個案和相關人員的內容。<cite><a href="https://www.twcpa.org.tw/ethicalregulations" target="_blank" rel="noopener">臺灣諮商心理學會《心理諮商督導倫理守則》5.2（2022 年 11 月通過）</a></cite></dd></div>
+        <div><dt>分享紀錄前，先取得同意</dt><dd>要把個案資料給機構內外的其他專業人員，先取得個案同意，最好是書面。紀錄只寫專業判斷需要的內容。<cite><a href="https://www.tcpu.org.tw/legal-and-ethical-complaints/7-counseling-psychologists-implement-business-record-writing-guidelines.html" target="_blank" rel="noopener">諮商心理師公會全聯會《執行業務紀錄撰寫與使用準則》第 4、7 條（2025 年 9 月修正）</a></cite></dd></div>
+        <div><dt>該留的留，該刪的刪</dt><dd>機構的執行業務紀錄至少要保存 10 年。課堂演練和研究的錄音，請依同意書、學校或倫理審查的約定保存和刪除。<cite><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020098" target="_blank" rel="noopener">《心理師法》第 25 條</a></cite></dd></div>
+      </dl>
+      <p class="tiny">也可以讀台灣輔導與諮商學會的<a href="https://www.guidance.org.tw/ethic202210.pdf" target="_blank" rel="noopener">《輔導與諮商專業倫理守則》（2022 年 10 月修正，PDF）</a>。這裡是 2026 年 12 月整理的重點，不是法律意見，請以原文和你所屬學校、機構的規定為準。工具能幫忙，倫理判斷還是在你手上。</p>
     </div>
     <ol class="footnotes">
       <li id="fn1">下載 App 需要網路。語音辨識等模型已經放在安裝檔裡，不用另外下載；裝好之後，轉逐字稿、分析和序號驗證都不需要連網。設定裡可以按「檢查新版本」，這時才會連到官網，只送出版本號；打開 App 時自動檢查預設關閉。Windows 版用微軟的 WebView2 顯示畫面，它會把必要的診斷資料傳給微軟，其他診斷資料依你的 Windows 設定；當機紀錄只留在你的電腦，錄音和逐字稿不會上傳。 <a href="#fnref1" aria-label="回到內文">↩</a></li>
-      <li>逐字稿、標記和筆記可以在 App 裡加密。錄音檔和影片不會另外加密，建議開啟電腦內建的硬碟加密：Mac 是 FileVault（系統設定 → 隱私權與安全性 → FileVault）；Windows 按「開始」搜尋「裝置加密」或「BitLocker」。App 也會在沒開時提醒你。</li>
+      <li id="fn2">逐字稿、標記和筆記可以在 App 裡加密。錄音檔和影片不會另外加密，建議開啟電腦內建的硬碟加密：Mac 是 FileVault（系統設定 → 隱私權與安全性 → FileVault）；Windows 按「開始」搜尋「裝置加密」或「BitLocker」。App 也會在沒開時提醒你。 <a href="#fnref2" aria-label="回到內文">↩</a></li>
     </ol>
   </div>
 </section>
