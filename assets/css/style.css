@@ -196,7 +196,6 @@ h1,h2,h3{line-height:1.3}
 .ethics{background:#fff;border:3px dashed var(--pink);border-radius:22px;padding:18px 22px}
 .ethics ul{margin:0;padding-left:1.2em}
 .norms{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 32px;margin:14px 0 16px}
-.norms div:last-child{grid-column:1/-1}
 .norms dt{font-weight:700;margin-bottom:.15em}
 .norms dd{margin:0}
 .norms cite{display:block;font-style:normal;font-size:14px;margin-top:.2em}
